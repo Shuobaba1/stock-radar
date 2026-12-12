@@ -4,6 +4,8 @@
 
 不需要服务器，不需要数据库：一个 Python 采集脚本 + 一个纯静态前端，跑在 GitHub Actions 和 GitHub Pages 上，**电脑关机也会每天更新**，手机在外面随时打开。
 
+> 部署示例：<https://shuobaba1.github.io/stock-radar/>（每小时更新一次）
+
 ![看板](docs/screenshot.png)
 
 ---
