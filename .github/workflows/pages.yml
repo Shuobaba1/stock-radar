@@ -3,6 +3,11 @@ name: Deploy site
 on:
   push:
     branches: [main]
+  # 采集 workflow 用仓库自带的 GITHUB_TOKEN 提交，这种提交不会触发 push，
+  # 所以这里显式监听它跑完再发布一次。
+  workflow_run:
+    workflows: ["Collect feed"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -16,6 +21,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
