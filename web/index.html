@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自选股雷达</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="menu-btn" id="btnMenu" aria-label="自选股列表">☰</button>
+      <div class="brand">
+        <span class="pulse"></span>
+        <span class="brand-name">自选股雷达</span>
+        <span class="brand-sub">A股 · 港股　公告与资讯</span>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span class="stamp" id="lastRefresh">尚未抓取</span>
+      <button class="btn primary" id="btnRefresh">刷新</button>
+    </div>
+  </header>
+
+  <div class="body">
+    <aside class="sidebar">
+      <div class="drawer-bar">
+        <span>我的自选</span>
+        <button class="drawer-close" id="btnNavClose" aria-label="关闭">×</button>
+      </div>
+      <div class="adder">
+        <input id="q" autocomplete="off" placeholder="添加自选：名称或代码">
+        <div class="suggest hidden" id="suggest"></div>
+      </div>
+
+      <nav class="stocklist" id="stockList"></nav>
+
+      <div class="sidebar-foot">
+        <span>数据：巨潮资讯 · 东方财富</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <h1 id="viewTitle">全部动态</h1>
+          <span class="count" id="viewCount"></span>
+        </div>
+        <div class="toolbar-right">
+          <div class="tabs" id="tabs">
+            <button data-kind="all" class="active">全部</button>
+            <button data-kind="ann">公告</button>
+            <button data-kind="news">资讯</button>
+            <button data-kind="report">研报</button>
+          </div>
+          <select id="days">
+            <option value="1">今天</option>
+            <option value="3">近 3 天</option>
+            <option value="7" selected>近 7 天</option>
+            <option value="30">近 30 天</option>
+            <option value="0">全部</option>
+          </select>
+          <label class="chk"><input type="checkbox" id="unreadOnly"> 只看未读</label>
+          <button class="btn ghost" id="btnSeen">标记已读</button>
+        </div>
+      </div>
+
+      <div class="list" id="list"></div>
+    </main>
+  </div>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<div class="toast hidden" id="toast"></div>
+<script src="./app.js"></script>
+</body>
+</html>

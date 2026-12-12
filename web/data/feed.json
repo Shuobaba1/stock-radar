@@ -1,0 +1,912 @@
+{
+ "generated_at": "2026-12-12 22:43:23",
+ "timezone": "Asia/Shanghai",
+ "window": {
+  "announcement_days": 30,
+  "news_days": 14,
+  "report_days": 180
+ },
+ "ai_enabled": false,
+ "stocks": [
+  {
+   "code": "600519",
+   "name": "贵州茅台",
+   "market": "A",
+   "price": 1542.0,
+   "change_pct": 1.08
+  },
+  {
+   "code": "00700",
+   "name": "腾讯控股",
+   "market": "HK",
+   "price": 347.2,
+   "change_pct": -0.63
+  },
+  {
+   "code": "300750",
+   "name": "宁德时代",
+   "market": "A",
+   "price": 206.34,
+   "change_pct": 2.09
+  }
+ ],
+ "items": [
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612123954242413.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "【一图看懂】本周A股最强股票涨逾61%，宁德时代“吸金”超13亿元",
+   "source": "中国证券报·中证金牛座",
+   "url": "https://finance.eastmoney.com/a/202612123954242413.html",
+   "pdf": "",
+   "published_at": "2026-12-12 16:58:08",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612123954221852.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "累计捐赠超41亿元！宁德时代曾毓群今年第三次向母校上海交大捐款",
+   "source": "上观新闻",
+   "url": "https://finance.eastmoney.com/a/202612123954221852.html",
+   "pdf": "",
+   "published_at": "2026-12-12 16:44:31",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612123954210572.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台中期分红超320亿元创三年新高，每10股派发现金红利256元",
+   "source": "红星资本局",
+   "url": "https://finance.eastmoney.com/a/202612123954210572.html",
+   "pdf": "",
+   "published_at": "2026-12-12 14:22:38",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612123954210133.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "旗翼科技与宁德时代、景德镇竹蜻蜓达成战略合作",
+   "source": "上海证券报·中国证券网",
+   "url": "https://finance.eastmoney.com/a/202612123954210133.html",
+   "pdf": "",
+   "published_at": "2026-12-12 14:17:13",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612123954197860.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代曾毓群今年第三次捐赠母校上海交大，近五年累计捐赠超41亿元",
+   "source": "上观新闻",
+   "url": "https://finance.eastmoney.com/a/202612123954197860.html",
+   "pdf": "",
+   "published_at": "2026-12-12 12:55:46",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:ann:cninfo:1225720858",
+   "stock_code": "600519",
+   "kind": "ann",
+   "title": "贵州茅台2026年中期权益分派实施公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225720858&orgId=gssh0600519",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-12/1225720858.PDF",
+   "published_at": "2026-12-12 00:00:00",
+   "level": 2,
+   "tags": [
+    "分红派息"
+   ]
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953910754.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "晶华微可能被实施重大违法强制退市；贵州茅台中期分红320.02亿元丨公告精选",
+   "source": "21世纪经济报道",
+   "url": "https://finance.eastmoney.com/a/202612113953910754.html",
+   "pdf": "",
+   "published_at": "2026-12-11 23:27:52",
+   "level": 1,
+   "tags": [
+    "退市"
+   ]
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612113953909734.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "全部注入教育基金！宁德时代：控股股东拟无偿捐赠3亿元股份",
+   "source": "每日经济新闻",
+   "url": "https://finance.eastmoney.com/a/202612113953909734.html",
+   "pdf": "",
+   "published_at": "2026-12-11 23:18:46",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612113953899157.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代：控股股东拟捐赠超150万股A股股份",
+   "source": "中国证券报",
+   "url": "https://finance.eastmoney.com/a/202612113953899157.html",
+   "pdf": "",
+   "published_at": "2026-12-11 22:47:03",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612113953896122.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代：控股股东拟无偿捐赠3亿元股份",
+   "source": "券商中国",
+   "url": "https://finance.eastmoney.com/a/202612113953896122.html",
+   "pdf": "",
+   "published_at": "2026-12-11 22:26:10",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612113953860666.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代：控股股东拟无偿捐赠150万股A股",
+   "source": "上海证券报·中国证券网",
+   "url": "https://finance.eastmoney.com/a/202612113953860666.html",
+   "pdf": "",
+   "published_at": "2026-12-11 22:13:15",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953877573.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台：拟每股派发现金红利25.60元",
+   "source": "证券日报",
+   "url": "https://finance.eastmoney.com/a/202612113953877573.html",
+   "pdf": "",
+   "published_at": "2026-12-11 21:26:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953807319.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台现2笔大宗交易 总成交金额7247.40万元",
+   "source": "证券时报网",
+   "url": "https://finance.eastmoney.com/a/202612113953807319.html",
+   "pdf": "",
+   "published_at": "2026-12-11 21:11:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612113953740195.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "南向资金追踪｜净买入近51亿港元 加仓腾讯及MINIMAX流出智谱",
+   "source": "财联社",
+   "url": "https://finance.eastmoney.com/a/202612113953740195.html",
+   "pdf": "",
+   "published_at": "2026-12-11 20:43:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:ann:cninfo:1225722915",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "关于控股股东无偿捐赠部分公司股份的公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225722915&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-11/1225722915.PDF",
+   "published_at": "2026-12-11 20:22:26",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953707615.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "每股25.60元，总额320.02亿元！贵州茅台中期分红创三年新高",
+   "source": "每日经济新闻",
+   "url": "https://finance.eastmoney.com/a/202612113953707615.html",
+   "pdf": "",
+   "published_at": "2026-12-11 20:09:07",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953706631.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台：将实施中期10派256元 股权登记日为12月17日",
+   "source": "上海证券报·中国证券网",
+   "url": "https://finance.eastmoney.com/a/202612113953706631.html",
+   "pdf": "",
+   "published_at": "2026-12-11 19:58:18",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953695945.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台“大红包”，下周“到账”",
+   "source": "上海证券报",
+   "url": "https://finance.eastmoney.com/a/202612113953695945.html",
+   "pdf": "",
+   "published_at": "2026-12-11 19:53:54",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953653221.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台将派发现金红利320亿",
+   "source": "新京报",
+   "url": "https://finance.eastmoney.com/a/202612113953653221.html",
+   "pdf": "",
+   "published_at": "2026-12-11 19:10:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612113953576377.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "南向资金今日净买入腾讯控股13.08亿港元",
+   "source": "人民财讯",
+   "url": "https://finance.eastmoney.com/a/202612113953576377.html",
+   "pdf": "",
+   "published_at": "2026-12-11 17:43:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612113953337542.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "港股午评：恒指跌超1%，恒科跌幅收窄至0.27%；半导体、有色、房地产下跌；煤炭、传媒上涨；MiniMax涨超16%；联想、百度、阿里、腾讯齐跌",
+   "source": "中新经纬",
+   "url": "https://finance.eastmoney.com/a/202612113953337542.html",
+   "pdf": "",
+   "published_at": "2026-12-11 12:07:18",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "00700:ann:em_hk:AN202612041832388491",
+   "stock_code": "00700",
+   "kind": "ann",
+   "title": "股份发行人证券变动的月报表2026年11月",
+   "source": "港交所",
+   "url": "https://data.eastmoney.com/notices/detail/00700/AN202612041832388491.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H2_AN202612041832388491_1.pdf",
+   "published_at": "2026-12-04 00:00:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "00700:ann:em_hk:AN202612041832388488",
+   "stock_code": "00700",
+   "kind": "ann",
+   "title": "翌日披露报表",
+   "source": "港交所",
+   "url": "https://data.eastmoney.com/notices/detail/00700/AN202612041832388488.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H2_AN202612041832388488_1.pdf",
+   "published_at": "2026-12-04 00:00:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:ann:cninfo:1225704517",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "H股公告（截至2026年11月30日止股份发行人的证券变动月报表）",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225704517&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704517.PDF",
+   "published_at": "2026-12-02 19:56:10",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:ann:cninfo:1225704396",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "关于回购公司A股股份的进展公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225704396&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704396.PDF",
+   "published_at": "2026-12-02 19:56:10",
+   "level": 2,
+   "tags": [
+    "回购"
+   ]
+  },
+  {
+   "uid": "300750:ann:cninfo:1225704377",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "关于参与投资的基金完成私募投资基金备案的公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225704377&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704377.PDF",
+   "published_at": "2026-12-02 19:56:10",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:ann:cninfo:1225704518",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "H股公告（翌日披露报表）",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225704518&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704518.PDF",
+   "published_at": "2026-12-02 19:56:08",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:ann:cninfo:1225692814",
+   "stock_code": "600519",
+   "kind": "ann",
+   "title": "贵州茅台第五届董事会2026年度第八次会议决议公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225692814&orgId=gssh0600519",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692814.PDF",
+   "published_at": "2026-11-28 00:00:00",
+   "level": 1,
+   "tags": [
+    "会议决议"
+   ]
+  },
+  {
+   "uid": "600519:ann:cninfo:1225692801",
+   "stock_code": "600519",
+   "kind": "ann",
+   "title": "贵州茅台2026年中期利润分配方案公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225692801&orgId=gssh0600519",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692801.PDF",
+   "published_at": "2026-11-28 00:00:00",
+   "level": 2,
+   "tags": [
+    "分红派息"
+   ]
+  },
+  {
+   "uid": "300750:ann:cninfo:1225693283",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "关于全资子公司参与投资产业投资基金的公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225693283&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225693283.PDF",
+   "published_at": "2026-11-27 18:36:28",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:ann:cninfo:1225691283",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "H股公告（翌日披露报表）",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225691283&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-26/1225691283.PDF",
+   "published_at": "2026-11-26 20:12:27",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:ann:cninfo:1225689004",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "H股公告（翌日披露报表）",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225689004&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-25/1225689004.PDF",
+   "published_at": "2026-11-25 20:06:11",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:report:em_report:AP202611251832010598",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "宁德时代2026年三季报点评：收入端保持高速增长，出货结构变化与政策影响逐步落地",
+   "source": "太平洋",
+   "url": "https://data.eastmoney.com/report/info/AP202611251832010598.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202611251832010598_1.pdf",
+   "published_at": "2026-11-25 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:ann:cninfo:1225684766",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "H股公告（翌日披露报表）",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225684766&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-23/1225684766.PDF",
+   "published_at": "2026-11-23 19:20:28",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:ann:cninfo:1225682424",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "H股公告（翌日披露报表）",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225682424&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-20/1225682424.PDF",
+   "published_at": "2026-11-20 19:18:09",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:ann:cninfo:1225680288",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "H股公告（翌日披露报表）",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225680288&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225680288.PDF",
+   "published_at": "2026-11-19 20:36:28",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:report:em_report:AP202611191831864270",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "利润略超预期，盈利筑底企稳",
+   "source": "中邮证券",
+   "url": "https://data.eastmoney.com/report/info/AP202611191831864270.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202611191831864270_1.pdf",
+   "published_at": "2026-11-19 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "00700:ann:em_hk:AN202611181831823688",
+   "stock_code": "00700",
+   "kind": "ann",
+   "title": "截至二零二六年九月三十日止三个月及九个月业绩公布",
+   "source": "港交所",
+   "url": "https://data.eastmoney.com/notices/detail/00700/AN202611181831823688.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H2_AN202611181831823688_1.pdf",
+   "published_at": "2026-11-18 00:00:00",
+   "level": 2,
+   "tags": [
+    "定期报告"
+   ]
+  },
+  {
+   "uid": "300750:ann:cninfo:1225676651",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "H股公告（翌日披露报表）",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225676651&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-17/1225676651.PDF",
+   "published_at": "2026-11-17 20:22:09",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:report:em_report:AP202611131831700667",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "三季度业绩增速转正，市场化改革重塑渠道和价格体系",
+   "source": "太平洋",
+   "url": "https://data.eastmoney.com/report/info/AP202611131831700667.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202611131831700667_1.pdf",
+   "published_at": "2026-11-13 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:report:em_report:AP202611131831687032",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "动储出货持续高增，短期盈利承压",
+   "source": "华安证券",
+   "url": "https://data.eastmoney.com/report/info/AP202611131831687032.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202611131831687032_1.pdf",
+   "published_at": "2026-11-13 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:report:em_report:AP202611111831628925",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "Q3盈利短期扰动，全球份额+换电布局持续加强",
+   "source": "国盛证券",
+   "url": "https://data.eastmoney.com/report/info/AP202611111831628925.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202611111831628925_1.pdf",
+   "published_at": "2026-11-11 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "600519:report:em_report:AP202611101831583829",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "2026年三季报点评：茅台酒增长平稳，直销占比持续提升",
+   "source": "西南证券",
+   "url": "https://data.eastmoney.com/report/info/AP202611101831583829.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202611101831583829_1.pdf",
+   "published_at": "2026-11-10 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "600519:report:em_report:AP202611081831533384",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "贵州茅台26Q3点评：市场化改革持续兑现",
+   "source": "华安证券",
+   "url": "https://data.eastmoney.com/report/info/AP202611081831533384.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202611081831533384_1.pdf",
+   "published_at": "2026-11-08 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "600519:report:em_report:AP202611041831416424",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "2026Q3收入同比增长3%，以销定产、全面向C持续推进",
+   "source": "国信证券",
+   "url": "https://data.eastmoney.com/report/info/AP202611041831416424.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202611041831416424_1.pdf",
+   "published_at": "2026-11-04 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "600519:report:em_report:AP202611031831375931",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "公司信息更新报告：营收业绩均超预期，后续增长仍有余力",
+   "source": "开源证券",
+   "url": "https://data.eastmoney.com/report/info/AP202611031831375931.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202611031831375931_1.pdf",
+   "published_at": "2026-11-03 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "600519:report:em_report:AP202611021831334793",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "点评报告：营收利润均同比正增长，大力推动渠道变革",
+   "source": "万联证券",
+   "url": "https://data.eastmoney.com/report/info/AP202611021831334793.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202611021831334793_1.pdf",
+   "published_at": "2026-11-02 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "600519:report:em_report:AP202611021831307711",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "市场化调整成效显著，Q3符合预期",
+   "source": "群益证券",
+   "url": "https://data.eastmoney.com/report/info/AP202611021831307711.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202611021831307711_1.pdf",
+   "published_at": "2026-11-02 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "600519:report:em_report:AP202611021831304660",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "公司2026三季报点评：直销夯实塔基，行稳必定致远",
+   "source": "东吴证券",
+   "url": "https://data.eastmoney.com/report/info/AP202611021831304660.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202611021831304660_1.pdf",
+   "published_at": "2026-11-02 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "600519:report:em_report:AP202611011831287508",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "公司事件点评报告：业绩稳增长，C端放量明显",
+   "source": "华鑫证券",
+   "url": "https://data.eastmoney.com/report/info/AP202611011831287508.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202611011831287508_1.pdf",
+   "published_at": "2026-11-01 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "600519:report:em_report:AP202610311831278978",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "业绩超预期，稳健配置首选",
+   "source": "国金证券",
+   "url": "https://data.eastmoney.com/report/info/AP202610311831278978.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202610311831278978_1.pdf",
+   "published_at": "2026-10-31 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:report:em_report:AP202610241830879510",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "出货量快速增长，盈利能力表现承压",
+   "source": "国信证券",
+   "url": "https://data.eastmoney.com/report/info/AP202610241830879510.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202610241830879510_1.pdf",
+   "published_at": "2026-10-24 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:report:em_report:AP202610241830877403",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "3季度出货维持高增，单位盈利承压；下调盈利预测",
+   "source": "交银国际证券",
+   "url": "https://data.eastmoney.com/report/info/AP202610241830877403.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202610241830877403_1.pdf",
+   "published_at": "2026-10-24 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:report:em_report:AP202610211830763926",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "Q3阶段性盈利承压，明年需求可以期待",
+   "source": "山西证券",
+   "url": "https://data.eastmoney.com/report/info/AP202610211830763926.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202610211830763926_1.pdf",
+   "published_at": "2026-10-21 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:report:em_report:AP202610211830762091",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "盈利短期承压，关注成本传导",
+   "source": "国金证券",
+   "url": "https://data.eastmoney.com/report/info/AP202610211830762091.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202610211830762091_1.pdf",
+   "published_at": "2026-10-21 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:report:em_report:AP202610211830744550",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "2026年三季报点评：出货延续高增，税费与产品结构影响盈利",
+   "source": "东吴证券",
+   "url": "https://data.eastmoney.com/report/info/AP202610211830744550.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202610211830744550_1.pdf",
+   "published_at": "2026-10-21 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:report:em_report:AP202610091830273047",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "A股估值分析：估值底就在当前，极端悲观情景下的盈利推演",
+   "source": "国信证券",
+   "url": "https://data.eastmoney.com/report/info/AP202610091830273047.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202610091830273047_1.pdf",
+   "published_at": "2026-10-09 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:report:em_report:AP202610091830238065",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "首次覆盖：盈利下行担忧被放大，技术领先+规模优势铸就高性价比",
+   "source": "爱建证券",
+   "url": "https://data.eastmoney.com/report/info/AP202610091830238065.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202610091830238065_1.pdf",
+   "published_at": "2026-10-09 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:report:em_report:AP202609291829995400",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "公司发布天行II商用车平台，动力电池需求旺盛，建议“买进”",
+   "source": "群益证券",
+   "url": "https://data.eastmoney.com/report/info/AP202609291829995400.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202609291829995400_1.pdf",
+   "published_at": "2026-09-29 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "600519:report:em_report:AP202609211829719676",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "贵州茅台公司跟踪报告：以动销定投放，缓解市场压力，低速稳态发展",
+   "source": "诚通证券",
+   "url": "https://data.eastmoney.com/report/info/AP202609211829719676.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202609211829719676_1.pdf",
+   "published_at": "2026-09-21 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "600519:report:em_report:AP202608211828244348",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "2026年中报点评：茅台酒稳健，系列酒主动调整",
+   "source": "西南证券",
+   "url": "https://data.eastmoney.com/report/info/AP202608211828244348.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202608211828244348_1.pdf",
+   "published_at": "2026-08-21 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "600519:report:em_report:AP202608211828236036",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "市场化改革带来短期业绩阵痛，公司改革成效显著，基本面仍具韧性",
+   "source": "中银证券",
+   "url": "https://data.eastmoney.com/report/info/AP202608211828236036.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202608211828236036_1.pdf",
+   "published_at": "2026-08-21 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "600519:report:em_report:AP202608191828157250",
+   "stock_code": "600519",
+   "kind": "report",
+   "title": "2026年中期业绩点评报告：提价与直销双轮驱动，改革深化稳基本盘",
+   "source": "万联证券",
+   "url": "https://data.eastmoney.com/report/info/AP202608191828157250.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202608191828157250_1.pdf",
+   "published_at": "2026-08-19 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:report:em_report:AP202607311827537552",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "业绩维持快速增长，回购彰显发展信心",
+   "source": "国信证券",
+   "url": "https://data.eastmoney.com/report/info/AP202607311827537552.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202607311827537552_1.pdf",
+   "published_at": "2026-07-31 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:report:em_report:AP202607291827453255",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "中报业绩符合预期，拟推出200-400亿元回购计划",
+   "source": "山西证券",
+   "url": "https://data.eastmoney.com/report/info/AP202607291827453255.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202607291827453255_1.pdf",
+   "published_at": "2026-07-29 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:report:em_report:AP202607281827423474",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "2026年半年报点评：回购股份夯实信心，业绩持续增长，符合预期",
+   "source": "西南证券",
+   "url": "https://data.eastmoney.com/report/info/AP202607281827423474.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202607281827423474_1.pdf",
+   "published_at": "2026-07-28 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  },
+  {
+   "uid": "300750:report:em_report:AP202607281827402414",
+   "stock_code": "300750",
+   "kind": "report",
+   "title": "2季度出货超预期，关注盈利修复节奏及供需变化；维持买入",
+   "source": "交银国际证券",
+   "url": "https://data.eastmoney.com/report/info/AP202607281827402414.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H3_AP202607281827402414_1.pdf",
+   "published_at": "2026-07-28 00:00:00",
+   "level": 0,
+   "tags": [
+    "研报"
+   ]
+  }
+ ],
+ "warnings": []
+}
