@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13 13:57:50",
+ "generated_at": "2026-12-14 05:29:41",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -80,18 +80,6 @@
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612123954197860.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代曾毓群今年第三次捐赠母校上海交大，近五年累计捐赠超41亿元",
-   "source": "上观新闻",
-   "url": "https://finance.eastmoney.com/a/202612123954197860.html",
-   "pdf": "",
-   "published_at": "2026-12-12 12:55:46",
-   "level": 0,
-   "tags": []
-  },
-  {
    "uid": "600519:ann:cninfo:1225720858",
    "stock_code": "600519",
    "kind": "ann",
@@ -118,30 +106,6 @@
    "tags": [
     "退市"
    ]
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612113953909734.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "全部注入教育基金！宁德时代：控股股东拟无偿捐赠3亿元股份",
-   "source": "每日经济新闻",
-   "url": "https://finance.eastmoney.com/a/202612113953909734.html",
-   "pdf": "",
-   "published_at": "2026-12-11 23:18:46",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612113953899157.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代：控股股东拟捐赠超150万股A股股份",
-   "source": "中国证券报",
-   "url": "https://finance.eastmoney.com/a/202612113953899157.html",
-   "pdf": "",
-   "published_at": "2026-12-11 22:47:03",
-   "level": 0,
-   "tags": []
   },
   {
    "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953877573.html",
@@ -212,30 +176,6 @@
    "url": "https://finance.eastmoney.com/a/202612113953706631.html",
    "pdf": "",
    "published_at": "2026-12-11 19:58:18",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953695945.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台“大红包”，下周“到账”",
-   "source": "上海证券报",
-   "url": "https://finance.eastmoney.com/a/202612113953695945.html",
-   "pdf": "",
-   "published_at": "2026-12-11 19:53:54",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953653221.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台将派发现金红利320亿",
-   "source": "新京报",
-   "url": "https://finance.eastmoney.com/a/202612113953653221.html",
-   "pdf": "",
-   "published_at": "2026-12-11 19:10:00",
    "level": 0,
    "tags": []
   },
