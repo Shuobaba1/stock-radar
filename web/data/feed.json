@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14 05:29:41",
+ "generated_at": "2026-12-14 17:59:08",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,70 +12,106 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1542.0,
-   "change_pct": 1.08
+   "price": 1539.8,
+   "change_pct": -0.14
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 347.2,
-   "change_pct": -0.63
+   "price": 351.2,
+   "change_pct": 1.15
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 206.34,
-   "change_pct": 2.09
+   "price": 207.84,
+   "change_pct": 0.73
   }
  ],
  "items": [
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612123954242413.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612143954734067.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "【一图看懂】本周A股最强股票涨逾61%，宁德时代“吸金”超13亿元",
-   "source": "中国证券报·中证金牛座",
-   "url": "https://finance.eastmoney.com/a/202612123954242413.html",
+   "title": "电力设备行业资金流入榜：宁德时代、顺钠股份等净流入资金居前",
+   "source": "证券时报网",
+   "url": "https://finance.eastmoney.com/a/202612143954734067.html",
    "pdf": "",
-   "published_at": "2026-12-12 16:58:08",
+   "published_at": "2026-12-14 16:54:00",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612123954221852.html",
-   "stock_code": "300750",
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612143954650346.html",
+   "stock_code": "00700",
    "kind": "news",
-   "title": "累计捐赠超41亿元！宁德时代曾毓群今年第三次向母校上海交大捐款",
-   "source": "上观新闻",
-   "url": "https://finance.eastmoney.com/a/202612123954221852.html",
+   "title": "港股评级汇总：兴业证券维持腾讯控股买入评级",
+   "source": "财联社",
+   "url": "https://finance.eastmoney.com/a/202612143954650346.html",
    "pdf": "",
-   "published_at": "2026-12-12 16:44:31",
+   "published_at": "2026-12-14 15:07:00",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612123954210572.html",
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612143954647241.html",
    "stock_code": "600519",
    "kind": "news",
-   "title": "贵州茅台中期分红超320亿元创三年新高，每10股派发现金红利256元",
-   "source": "红星资本局",
-   "url": "https://finance.eastmoney.com/a/202612123954210572.html",
+   "title": "时隔12个交易日 A股千元股再度仅剩贵州茅台",
+   "source": "东方财富Choice数据",
+   "url": "https://finance.eastmoney.com/a/202612143954647241.html",
    "pdf": "",
-   "published_at": "2026-12-12 14:22:38",
+   "published_at": "2026-12-14 15:02:14",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612123954210133.html",
+   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612143954611692.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台创中期分红历史新高！食品饮料ETF天弘（159736）标的指数盘中涨0.61%，估值低于近十年超93%时间",
+   "source": "每日经济新闻",
+   "url": "https://stock.eastmoney.com/a/202612143954611692.html",
+   "pdf": "",
+   "published_at": "2026-12-14 13:49:49",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612143954598679.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "每股现金红利25.60元！红利质量（931468.CSI）新晋成分股贵州茅台（600519.SH）发布2026年中期权益分派实施公告！",
+   "source": "每日经济新闻",
+   "url": "https://stock.eastmoney.com/a/202612143954598679.html",
+   "pdf": "",
+   "published_at": "2026-12-14 11:55:06",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612143954607373.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "豪掷320亿元！贵州茅台中期分红落地，每股派现25.6元",
+   "source": "每日经济新闻",
+   "url": "https://stock.eastmoney.com/a/202612143954607373.html",
+   "pdf": "",
+   "published_at": "2026-12-14 11:34:49",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612143954542672.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "旗翼科技与宁德时代、景德镇竹蜻蜓达成战略合作",
-   "source": "上海证券报·中国证券网",
-   "url": "https://finance.eastmoney.com/a/202612123954210133.html",
+   "title": "与长安汽车联合开发换电车型系列 宁德时代(03750)早盘涨超4%",
+   "source": "财中社",
+   "url": "https://finance.eastmoney.com/a/202612143954542672.html",
    "pdf": "",
-   "published_at": "2026-12-12 14:17:13",
+   "published_at": "2026-12-14 10:59:00",
    "level": 0,
    "tags": []
   },
@@ -94,56 +130,6 @@
    ]
   },
   {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953910754.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "晶华微可能被实施重大违法强制退市；贵州茅台中期分红320.02亿元丨公告精选",
-   "source": "21世纪经济报道",
-   "url": "https://finance.eastmoney.com/a/202612113953910754.html",
-   "pdf": "",
-   "published_at": "2026-12-11 23:27:52",
-   "level": 1,
-   "tags": [
-    "退市"
-   ]
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953877573.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台：拟每股派发现金红利25.60元",
-   "source": "证券日报",
-   "url": "https://finance.eastmoney.com/a/202612113953877573.html",
-   "pdf": "",
-   "published_at": "2026-12-11 21:26:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953807319.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台现2笔大宗交易 总成交金额7247.40万元",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612113953807319.html",
-   "pdf": "",
-   "published_at": "2026-12-11 21:11:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612113953740195.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "南向资金追踪｜净买入近51亿港元 加仓腾讯及MINIMAX流出智谱",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612113953740195.html",
-   "pdf": "",
-   "published_at": "2026-12-11 20:43:00",
-   "level": 0,
-   "tags": []
-  },
-  {
    "uid": "300750:ann:cninfo:1225722915",
    "stock_code": "300750",
    "kind": "ann",
@@ -152,54 +138,6 @@
    "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225722915&orgId=GD165627",
    "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-11/1225722915.PDF",
    "published_at": "2026-12-11 20:22:26",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953707615.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "每股25.60元，总额320.02亿元！贵州茅台中期分红创三年新高",
-   "source": "每日经济新闻",
-   "url": "https://finance.eastmoney.com/a/202612113953707615.html",
-   "pdf": "",
-   "published_at": "2026-12-11 20:09:07",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612113953706631.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台：将实施中期10派256元 股权登记日为12月17日",
-   "source": "上海证券报·中国证券网",
-   "url": "https://finance.eastmoney.com/a/202612113953706631.html",
-   "pdf": "",
-   "published_at": "2026-12-11 19:58:18",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612113953576377.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "南向资金今日净买入腾讯控股13.08亿港元",
-   "source": "人民财讯",
-   "url": "https://finance.eastmoney.com/a/202612113953576377.html",
-   "pdf": "",
-   "published_at": "2026-12-11 17:43:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612113953337542.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "港股午评：恒指跌超1%，恒科跌幅收窄至0.27%；半导体、有色、房地产下跌；煤炭、传媒上涨；MiniMax涨超16%；联想、百度、阿里、腾讯齐跌",
-   "source": "中新经纬",
-   "url": "https://finance.eastmoney.com/a/202612113953337542.html",
-   "pdf": "",
-   "published_at": "2026-12-11 12:07:18",
    "level": 0,
    "tags": []
   },
