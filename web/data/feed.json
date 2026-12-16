@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16 23:22:47",
+ "generated_at": "2026-12-17 07:02:58",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -112,30 +112,6 @@
    "url": "https://stock.eastmoney.com/a/202612163956870390.html",
    "pdf": "",
    "published_at": "2026-12-16 16:01:30",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://stock.eastmoney.com/a/202612163956864322.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "碳酸锂期货涨超5%，什么情况？电池ETF汇添富(159796)指数涨超1.2%，宁德时代钠电池拿下60GWh储能订单！",
-   "source": "界面新闻",
-   "url": "https://stock.eastmoney.com/a/202612163956864322.html",
-   "pdf": "",
-   "published_at": "2026-12-16 15:57:19",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://stock.eastmoney.com/a/202612163956839424.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代公示250MWh固态研发项目，新能源车ETF华夏（515030）盘中成交额居同类第一",
-   "source": "每日经济新闻",
-   "url": "https://stock.eastmoney.com/a/202612163956839424.html",
-   "pdf": "",
-   "published_at": "2026-12-16 15:29:11",
    "level": 0,
    "tags": []
   },
