@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16 11:43:10",
+ "generated_at": "2026-12-16 23:22:47",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,25 +12,133 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1508.98,
-   "change_pct": -1.05
+   "price": 1514.02,
+   "change_pct": -0.72
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 340.8,
-   "change_pct": -1.33
+   "price": 342.4,
+   "change_pct": -0.87
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 206.76,
-   "change_pct": 0.71
+   "price": 206.16,
+   "change_pct": 0.42
   }
  ],
  "items": [
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612163957075596.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代获墨西哥首个GWh级储能订单",
+   "source": "北京商报",
+   "url": "https://finance.eastmoney.com/a/202612163957075596.html",
+   "pdf": "",
+   "published_at": "2026-12-16 20:59:03",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612163957002345.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "苹果CEO宣布：将捐款支援甘肃地震灾区；中国一汽、贵州茅台、韩红基金会也出手了",
+   "source": "每日经济新闻",
+   "url": "https://finance.eastmoney.com/a/202612163957002345.html",
+   "pdf": "",
+   "published_at": "2026-12-16 19:10:24",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612163956961337.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代与CIP签约 拿下墨西哥首个GWh级储能大单",
+   "source": "界面新闻",
+   "url": "https://finance.eastmoney.com/a/202612163956961337.html",
+   "pdf": "",
+   "published_at": "2026-12-16 18:05:03",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612163956952272.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代12月16日大宗交易成交1400.97万元",
+   "source": "证券时报网",
+   "url": "https://finance.eastmoney.com/a/202612163956952272.html",
+   "pdf": "",
+   "published_at": "2026-12-16 17:42:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612163956948982.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "食品饮料行业资金流出榜：贵州茅台等5股净流出资金超亿元",
+   "source": "证券时报网",
+   "url": "https://finance.eastmoney.com/a/202612163956948982.html",
+   "pdf": "",
+   "published_at": "2026-12-16 17:34:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://stock.eastmoney.com/a/202612163956893628.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "大宗交易：宁德时代成交1400.97万元，折价20.33%（12-16）",
+   "source": "东方财富Choice数据",
+   "url": "https://stock.eastmoney.com/a/202612163956893628.html",
+   "pdf": "",
+   "published_at": "2026-12-16 16:32:47",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://stock.eastmoney.com/a/202612163956870390.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代新型动力电池生产项目环评得以公示，产业链迎验证大年，新能源车ETF华夏（515030）盘中成交额居同类第一",
+   "source": "21世纪经济报道",
+   "url": "https://stock.eastmoney.com/a/202612163956870390.html",
+   "pdf": "",
+   "published_at": "2026-12-16 16:01:30",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://stock.eastmoney.com/a/202612163956864322.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "碳酸锂期货涨超5%，什么情况？电池ETF汇添富(159796)指数涨超1.2%，宁德时代钠电池拿下60GWh储能订单！",
+   "source": "界面新闻",
+   "url": "https://stock.eastmoney.com/a/202612163956864322.html",
+   "pdf": "",
+   "published_at": "2026-12-16 15:57:19",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://stock.eastmoney.com/a/202612163956839424.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代公示250MWh固态研发项目，新能源车ETF华夏（515030）盘中成交额居同类第一",
+   "source": "每日经济新闻",
+   "url": "https://stock.eastmoney.com/a/202612163956839424.html",
+   "pdf": "",
+   "published_at": "2026-12-16 15:29:11",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612163956674560.html",
    "stock_code": "00700",
@@ -52,66 +160,6 @@
    "url": "https://hk.eastmoney.com/a/202612163956415084.html",
    "pdf": "",
    "published_at": "2026-12-16 08:16:04",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612163956192379.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "二连板中恒电气称宁德时代增资事项有序推进中",
-   "source": "证券时报",
-   "url": "https://finance.eastmoney.com/a/202612163956192379.html",
-   "pdf": "",
-   "published_at": "2026-12-16 05:05:11",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612153956028346.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "腾讯控股获南向资金连续4天净买入",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612153956028346.html",
-   "pdf": "",
-   "published_at": "2026-12-15 21:19:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612153956016712.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "2连板涨停！002364：宁德时代增资事项有序推进中",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612153956016712.html",
-   "pdf": "",
-   "published_at": "2026-12-15 20:55:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612153955951022.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "南向资金追踪｜净买入近103亿港元 加仓建行和腾讯流出优必选",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612153955951022.html",
-   "pdf": "",
-   "published_at": "2026-12-15 20:02:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612153955941629.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台大手笔分红将发放，沪市中期分红已派发超6380亿",
-   "source": "新京报",
-   "url": "https://finance.eastmoney.com/a/202612153955941629.html",
-   "pdf": "",
-   "published_at": "2026-12-15 19:49:00",
    "level": 0,
    "tags": []
   },
