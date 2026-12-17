@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 07:02:58",
+ "generated_at": "2026-12-17 11:15:05",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,34 +12,46 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1514.02,
-   "change_pct": -0.72
+   "price": 1515.11,
+   "change_pct": 0.07
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 342.4,
-   "change_pct": -0.87
+   "price": 340.8,
+   "change_pct": -0.47
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 206.16,
-   "change_pct": 0.42
+   "price": 206.82,
+   "change_pct": 0.32
   }
  ],
  "items": [
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612163957075596.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173957771673.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "宁德时代获墨西哥首个GWh级储能订单",
-   "source": "北京商报",
-   "url": "https://finance.eastmoney.com/a/202612163957075596.html",
+   "title": "钠创新能源联合宁德时代中标100MW/200MWh电网侧新型储能项目",
+   "source": "界面新闻",
+   "url": "https://finance.eastmoney.com/a/202612173957771673.html",
    "pdf": "",
-   "published_at": "2026-12-16 20:59:03",
+   "published_at": "2026-12-17 10:26:24",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173957389460.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "能源早报｜宁德时代拿下墨西哥首个GWh级储能大单；中创新航动力电池装车量创新高达10.9GWh",
+   "source": "界面新闻",
+   "url": "https://finance.eastmoney.com/a/202612173957389460.html",
+   "pdf": "",
+   "published_at": "2026-12-17 08:13:05",
    "level": 0,
    "tags": []
   },
@@ -52,66 +64,6 @@
    "url": "https://finance.eastmoney.com/a/202612163957002345.html",
    "pdf": "",
    "published_at": "2026-12-16 19:10:24",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612163956961337.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代与CIP签约 拿下墨西哥首个GWh级储能大单",
-   "source": "界面新闻",
-   "url": "https://finance.eastmoney.com/a/202612163956961337.html",
-   "pdf": "",
-   "published_at": "2026-12-16 18:05:03",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612163956952272.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代12月16日大宗交易成交1400.97万元",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612163956952272.html",
-   "pdf": "",
-   "published_at": "2026-12-16 17:42:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612163956948982.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "食品饮料行业资金流出榜：贵州茅台等5股净流出资金超亿元",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612163956948982.html",
-   "pdf": "",
-   "published_at": "2026-12-16 17:34:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://stock.eastmoney.com/a/202612163956893628.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "大宗交易：宁德时代成交1400.97万元，折价20.33%（12-16）",
-   "source": "东方财富Choice数据",
-   "url": "https://stock.eastmoney.com/a/202612163956893628.html",
-   "pdf": "",
-   "published_at": "2026-12-16 16:32:47",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://stock.eastmoney.com/a/202612163956870390.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代新型动力电池生产项目环评得以公示，产业链迎验证大年，新能源车ETF华夏（515030）盘中成交额居同类第一",
-   "source": "21世纪经济报道",
-   "url": "https://stock.eastmoney.com/a/202612163956870390.html",
-   "pdf": "",
-   "published_at": "2026-12-16 16:01:30",
    "level": 0,
    "tags": []
   },
