@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 17:54:58",
+ "generated_at": "2026-12-18 00:32:03",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -32,40 +32,170 @@
  ],
  "items": [
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173957998475.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958198271.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "电力设备行业今日净流出资金11.55亿元，宁德时代等11股净流出资金超5000万元",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612173957998475.html",
+   "title": "宁德时代：国内头部eVTOL企业峰飞航空拟拆除红筹架构，公司仍持股30.4%",
+   "source": "时代财经",
+   "url": "https://finance.eastmoney.com/a/202612173958198271.html",
    "pdf": "",
-   "published_at": "2026-12-17 17:40:00",
+   "published_at": "2026-12-17 21:53:42",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173957997792.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958206875.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "宁德时代与国家核电合作！在湛江成立第二核能公司",
-   "source": "时代周报",
-   "url": "https://finance.eastmoney.com/a/202612173957997792.html",
+   "title": "宁德时代：董事会审议通过《关于参股公司股权重组暨关联交易的议案》等议案",
+   "source": "证券日报",
+   "url": "https://finance.eastmoney.com/a/202612173958206875.html",
    "pdf": "",
-   "published_at": "2026-12-17 17:35:55",
+   "published_at": "2026-12-17 21:36:00",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173957932581.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958186062.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "宁德时代、国家核电等在湛江成立第二核能公司",
-   "source": "人民财讯",
-   "url": "https://finance.eastmoney.com/a/202612173957932581.html",
+   "title": "宁德时代，注销超12万份股票期权",
+   "source": "券商中国",
+   "url": "https://finance.eastmoney.com/a/202612173958186062.html",
    "pdf": "",
-   "published_at": "2026-12-17 16:09:56",
+   "published_at": "2026-12-17 21:36:00",
    "level": 0,
    "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958164332.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代最新公告：注销",
+   "source": "每日经济新闻",
+   "url": "https://finance.eastmoney.com/a/202612173958164332.html",
+   "pdf": "",
+   "published_at": "2026-12-17 21:29:33",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612173958152541.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台拟明日发放320亿元现金红利",
+   "source": "财闻",
+   "url": "https://finance.eastmoney.com/a/202612173958152541.html",
+   "pdf": "",
+   "published_at": "2026-12-17 21:13:17",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958141787.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "1人离职、45人到期未行权，宁德时代将注销约12.14万份股票期权",
+   "source": "每日经济新闻",
+   "url": "https://finance.eastmoney.com/a/202612173958141787.html",
+   "pdf": "",
+   "published_at": "2026-12-17 20:57:38",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958080246.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代：参股公司AutoFlight股权重组，公司持峰飞股份30.40%",
+   "source": "财闻",
+   "url": "https://finance.eastmoney.com/a/202612173958080246.html",
+   "pdf": "",
+   "published_at": "2026-12-17 19:40:50",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958077424.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代：注销12.14万份已授予尚未行权的股票期权",
+   "source": "财联社",
+   "url": "https://finance.eastmoney.com/a/202612173958077424.html",
+   "pdf": "",
+   "published_at": "2026-12-17 19:35:24",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:ann:cninfo:1225732431",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "关于注销部分已授予尚未行权的股票期权的公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225732431&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-17/1225732431.PDF",
+   "published_at": "2026-12-17 19:06:30",
+   "level": 2,
+   "tags": [
+    "股权激励"
+   ]
+  },
+  {
+   "uid": "300750:ann:cninfo:1225732429",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "关于参股公司股权重组暨关联交易的公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225732429&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-17/1225732429.PDF",
+   "published_at": "2026-12-17 19:06:30",
+   "level": 1,
+   "tags": [
+    "其他关注"
+   ]
+  },
+  {
+   "uid": "300750:ann:cninfo:1225732433",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "上海市通力律师事务所关于宁德时代新能源科技股份有限公司2021年股票期权与限制性股票激励计划注销部分已获授但尚未行权的股票期权的法律意见书",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225732433&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-17/1225732433.PDF",
+   "published_at": "2026-12-17 19:06:29",
+   "level": 2,
+   "tags": [
+    "股权激励"
+   ]
+  },
+  {
+   "uid": "300750:ann:cninfo:1225732430",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "第四届董事会第二十二次会议决议公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225732430&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-17/1225732430.PDF",
+   "published_at": "2026-12-17 19:06:28",
+   "level": 1,
+   "tags": [
+    "会议决议"
+   ]
+  },
+  {
+   "uid": "300750:ann:cninfo:1225732432",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "宁德时代新能源科技股份有限公司第四届董事会薪酬与考核委员会关于2021年股票期权与限制性股票激励计划注销部分已获授但尚未行权的股票期权的核查意见",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225732432&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-17/1225732432.PDF",
+   "published_at": "2026-12-17 19:06:27",
+   "level": 2,
+   "tags": [
+    "股权激励"
+   ]
   },
   {
    "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612163956674560.html",
@@ -76,18 +206,6 @@
    "url": "https://finance.eastmoney.com/a/202612163956674560.html",
    "pdf": "",
    "published_at": "2026-12-16 09:29:57",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://hk.eastmoney.com/a/202612163956415084.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "早报丨小摩料明年标普目标至7700点，关注融资收紧与AI投资风险；英伟达市值高位蒸发近3万亿美元，特朗普称将看事态如何发展；“大空头”伯里看好港股，京东为最大港股持仓",
-   "source": "东方财富(国际)",
-   "url": "https://hk.eastmoney.com/a/202612163956415084.html",
-   "pdf": "",
-   "published_at": "2026-12-16 08:16:04",
    "level": 0,
    "tags": []
   },
@@ -332,18 +450,6 @@
    "tags": [
     "定期报告"
    ]
-  },
-  {
-   "uid": "300750:ann:cninfo:1225676651",
-   "stock_code": "300750",
-   "kind": "ann",
-   "title": "H股公告（翌日披露报表）",
-   "source": "巨潮资讯",
-   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225676651&orgId=GD165627",
-   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-17/1225676651.PDF",
-   "published_at": "2026-11-17 20:22:09",
-   "level": 0,
-   "tags": []
   },
   {
    "uid": "600519:report:em_report:AP202611131831700667",
