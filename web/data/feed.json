@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 00:32:03",
+ "generated_at": "2026-12-18 05:11:42",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -100,30 +100,6 @@
    "url": "https://finance.eastmoney.com/a/202612173958141787.html",
    "pdf": "",
    "published_at": "2026-12-17 20:57:38",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958080246.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代：参股公司AutoFlight股权重组，公司持峰飞股份30.40%",
-   "source": "财闻",
-   "url": "https://finance.eastmoney.com/a/202612173958080246.html",
-   "pdf": "",
-   "published_at": "2026-12-17 19:40:50",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958077424.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代：注销12.14万份已授予尚未行权的股票期权",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612173958077424.html",
-   "pdf": "",
-   "published_at": "2026-12-17 19:35:24",
    "level": 0,
    "tags": []
   },
