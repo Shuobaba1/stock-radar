@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 11:15:05",
+ "generated_at": "2026-12-17 17:54:58",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,58 +12,58 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1515.11,
-   "change_pct": 0.07
+   "price": 1512.0,
+   "change_pct": -0.13
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 340.8,
-   "change_pct": -0.47
+   "price": 342.0,
+   "change_pct": -0.12
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 206.82,
-   "change_pct": 0.32
+   "price": 206.73,
+   "change_pct": 0.28
   }
  ],
  "items": [
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173957771673.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173957998475.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "钠创新能源联合宁德时代中标100MW/200MWh电网侧新型储能项目",
-   "source": "界面新闻",
-   "url": "https://finance.eastmoney.com/a/202612173957771673.html",
+   "title": "电力设备行业今日净流出资金11.55亿元，宁德时代等11股净流出资金超5000万元",
+   "source": "证券时报网",
+   "url": "https://finance.eastmoney.com/a/202612173957998475.html",
    "pdf": "",
-   "published_at": "2026-12-17 10:26:24",
+   "published_at": "2026-12-17 17:40:00",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173957389460.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173957997792.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "能源早报｜宁德时代拿下墨西哥首个GWh级储能大单；中创新航动力电池装车量创新高达10.9GWh",
-   "source": "界面新闻",
-   "url": "https://finance.eastmoney.com/a/202612173957389460.html",
+   "title": "宁德时代与国家核电合作！在湛江成立第二核能公司",
+   "source": "时代周报",
+   "url": "https://finance.eastmoney.com/a/202612173957997792.html",
    "pdf": "",
-   "published_at": "2026-12-17 08:13:05",
+   "published_at": "2026-12-17 17:35:55",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612163957002345.html",
-   "stock_code": "600519",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173957932581.html",
+   "stock_code": "300750",
    "kind": "news",
-   "title": "苹果CEO宣布：将捐款支援甘肃地震灾区；中国一汽、贵州茅台、韩红基金会也出手了",
-   "source": "每日经济新闻",
-   "url": "https://finance.eastmoney.com/a/202612163957002345.html",
+   "title": "宁德时代、国家核电等在湛江成立第二核能公司",
+   "source": "人民财讯",
+   "url": "https://finance.eastmoney.com/a/202612173957932581.html",
    "pdf": "",
-   "published_at": "2026-12-16 19:10:24",
+   "published_at": "2026-12-17 16:09:56",
    "level": 0,
    "tags": []
   },
