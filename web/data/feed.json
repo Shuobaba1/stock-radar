@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 05:11:42",
+ "generated_at": "2026-12-18 08:32:25",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -32,50 +32,26 @@
  ],
  "items": [
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958198271.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612183958594866.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "宁德时代：国内头部eVTOL企业峰飞航空拟拆除红筹架构，公司仍持股30.4%",
-   "source": "时代财经",
-   "url": "https://finance.eastmoney.com/a/202612173958198271.html",
+   "title": "盘前必读丨美股大涨纳指劲升4.14%；宁德时代注销超12万份股票期权",
+   "source": "第一财经",
+   "url": "https://finance.eastmoney.com/a/202612183958594866.html",
    "pdf": "",
-   "published_at": "2026-12-17 21:53:42",
+   "published_at": "2026-12-18 08:06:27",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958206875.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612183958363281.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "宁德时代：董事会审议通过《关于参股公司股权重组暨关联交易的议案》等议案",
-   "source": "证券日报",
-   "url": "https://finance.eastmoney.com/a/202612173958206875.html",
-   "pdf": "",
-   "published_at": "2026-12-17 21:36:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958186062.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代，注销超12万份股票期权",
-   "source": "券商中国",
-   "url": "https://finance.eastmoney.com/a/202612173958186062.html",
-   "pdf": "",
-   "published_at": "2026-12-17 21:36:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958164332.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代最新公告：注销",
+   "title": "宁德时代拿下墨西哥首个GWh级储能大单；崔东树：全国乘用车行业11月末库存353万辆丨汽车早参",
    "source": "每日经济新闻",
-   "url": "https://finance.eastmoney.com/a/202612173958164332.html",
+   "url": "https://finance.eastmoney.com/a/202612183958363281.html",
    "pdf": "",
-   "published_at": "2026-12-17 21:29:33",
+   "published_at": "2026-12-18 07:00:04",
    "level": 0,
    "tags": []
   },
@@ -83,23 +59,23 @@
    "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612173958152541.html",
    "stock_code": "600519",
    "kind": "news",
-   "title": "贵州茅台拟明日发放320亿元现金红利",
+   "title": "贵州茅台拟今日发放320亿元现金红利",
    "source": "财闻",
    "url": "https://finance.eastmoney.com/a/202612173958152541.html",
    "pdf": "",
-   "published_at": "2026-12-17 21:13:17",
+   "published_at": "2026-12-18 06:43:13",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958141787.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958186062.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "1人离职、45人到期未行权，宁德时代将注销约12.14万份股票期权",
-   "source": "每日经济新闻",
-   "url": "https://finance.eastmoney.com/a/202612173958141787.html",
+   "title": "宁德时代注销超12万份股票期权",
+   "source": "券商中国",
+   "url": "https://finance.eastmoney.com/a/202612173958186062.html",
    "pdf": "",
-   "published_at": "2026-12-17 20:57:38",
+   "published_at": "2026-12-18 01:36:00",
    "level": 0,
    "tags": []
   },
@@ -172,18 +148,6 @@
    "tags": [
     "股权激励"
    ]
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612163956674560.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "港股开盘：恒指、恒科跌超1%；汽车、银行、半导体、有色跌幅居前；百度、网易、阿里、快手、腾讯集体下跌",
-   "source": "中新经纬",
-   "url": "https://finance.eastmoney.com/a/202612163956674560.html",
-   "pdf": "",
-   "published_at": "2026-12-16 09:29:57",
-   "level": 0,
-   "tags": []
   },
   {
    "uid": "600519:ann:cninfo:1225720858",
@@ -411,20 +375,6 @@
    "level": 0,
    "tags": [
     "研报"
-   ]
-  },
-  {
-   "uid": "00700:ann:em_hk:AN202611181831823688",
-   "stock_code": "00700",
-   "kind": "ann",
-   "title": "截至二零二六年九月三十日止三个月及九个月业绩公布",
-   "source": "港交所",
-   "url": "https://data.eastmoney.com/notices/detail/00700/AN202611181831823688.html",
-   "pdf": "https://pdf.dfcfw.com/pdf/H2_AN202611181831823688_1.pdf",
-   "published_at": "2026-11-18 00:00:00",
-   "level": 2,
-   "tags": [
-    "定期报告"
    ]
   },
   {
