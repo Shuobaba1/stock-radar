@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 14:33:32",
+ "generated_at": "2026-12-18 21:50:17",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,25 +12,73 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1510.54,
-   "change_pct": 1.62
+   "price": 1516.44,
+   "change_pct": 2.02
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 340.6,
-   "change_pct": -0.41
+   "price": 341.0,
+   "change_pct": -0.29
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 205.87,
-   "change_pct": -0.42
+   "price": 205.3,
+   "change_pct": -0.69
   }
  ],
  "items": [
+  {
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612183959244081.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "南向资金追踪｜本周净买入超114亿港元 加仓腾讯及建行流出百济神州",
+   "source": "财联社",
+   "url": "https://finance.eastmoney.com/a/202612183959244081.html",
+   "pdf": "",
+   "published_at": "2026-12-18 20:05:48",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612183959184953.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "华境汽车与宁德时代、时代电服将在华境专属体验中心全面建设第三代巧克力换电站",
+   "source": "证券时报网",
+   "url": "https://finance.eastmoney.com/a/202612183959184953.html",
+   "pdf": "",
+   "published_at": "2026-12-18 19:06:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612183959076794.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "21个月亏损逾8亿、营收下滑 宁德时代参股峰飞航空拟拆除红筹",
+   "source": "澎湃新闻",
+   "url": "https://finance.eastmoney.com/a/202612183959076794.html",
+   "pdf": "",
+   "published_at": "2026-12-18 17:08:01",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612183958994414.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代在株洲投资成立新能源公司",
+   "source": "人民财讯",
+   "url": "https://finance.eastmoney.com/a/202612183958994414.html",
+   "pdf": "",
+   "published_at": "2026-12-18 15:26:37",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612183958926478.html",
    "stock_code": "600519",
@@ -68,18 +116,6 @@
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://stock.eastmoney.com/a/202612183958860331.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "固态电池国标启动！宁德时代等加快中试产线落地",
-   "source": "界面新闻",
-   "url": "https://stock.eastmoney.com/a/202612183958860331.html",
-   "pdf": "",
-   "published_at": "2026-12-18 10:31:47",
-   "level": 0,
-   "tags": []
-  },
-  {
    "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612183958859444.html",
    "stock_code": "600519",
    "kind": "news",
@@ -92,26 +128,14 @@
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612183958594866.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "盘前必读丨美股大涨纳指劲升4.14%；宁德时代注销超12万份股票期权",
-   "source": "第一财经",
-   "url": "https://finance.eastmoney.com/a/202612183958594866.html",
-   "pdf": "",
-   "published_at": "2026-12-18 08:06:27",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612173958152541.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台拟今日发放320亿元现金红利",
-   "source": "财闻",
-   "url": "https://finance.eastmoney.com/a/202612173958152541.html",
-   "pdf": "",
-   "published_at": "2026-12-18 06:43:13",
+   "uid": "00700:ann:em_hk:AN202612181832882763",
+   "stock_code": "00700",
+   "kind": "ann",
+   "title": "公告 - 董事会",
+   "source": "港交所",
+   "url": "https://data.eastmoney.com/notices/detail/00700/AN202612181832882763.html",
+   "pdf": "https://pdf.dfcfw.com/pdf/H2_AN202612181832882763_1.pdf",
+   "published_at": "2026-12-18 00:00:00",
    "level": 0,
    "tags": []
   },
