@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 21:50:17",
+ "generated_at": "2026-12-19 02:52:48",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -68,18 +68,6 @@
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612183958994414.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代在株洲投资成立新能源公司",
-   "source": "人民财讯",
-   "url": "https://finance.eastmoney.com/a/202612183958994414.html",
-   "pdf": "",
-   "published_at": "2026-12-18 15:26:37",
-   "level": 0,
-   "tags": []
-  },
-  {
    "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612183958926478.html",
    "stock_code": "600519",
    "kind": "news",
@@ -112,18 +100,6 @@
    "url": "https://stock.eastmoney.com/a/202612183958875144.html",
    "pdf": "",
    "published_at": "2026-12-18 10:55:14",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612183958859444.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "320亿元中期分红落地 贵州茅台分红融资比领跑A股",
-   "source": "中国证券报",
-   "url": "https://finance.eastmoney.com/a/202612183958859444.html",
-   "pdf": "",
-   "published_at": "2026-12-18 10:22:41",
    "level": 0,
    "tags": []
   },
