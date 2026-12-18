@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 08:32:25",
+ "generated_at": "2026-12-18 14:33:32",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,25 +12,85 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1512.0,
-   "change_pct": -0.13
+   "price": 1510.54,
+   "change_pct": 1.62
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 342.0,
-   "change_pct": -0.12
+   "price": 340.6,
+   "change_pct": -0.41
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 206.73,
-   "change_pct": 0.28
+   "price": 205.87,
+   "change_pct": -0.42
   }
  ],
  "items": [
+  {
+   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612183958926478.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "每股派25.6元！贵州茅台320亿中期分红发放落地",
+   "source": "每日经济新闻",
+   "url": "https://stock.eastmoney.com/a/202612183958926478.html",
+   "pdf": "",
+   "published_at": "2026-12-18 12:44:16",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612183958919619.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台发320亿“红包”！红利质量ETF招商（159209）连续5日获资金净流入！中信证券：质量与类红利为底仓跨年",
+   "source": "21世纪经济报道",
+   "url": "https://stock.eastmoney.com/a/202612183958919619.html",
+   "pdf": "",
+   "published_at": "2026-12-18 11:14:20",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612183958875144.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "连续5日抢筹！红利质量ETF招商(159209)飘红，头号权重贵州茅台分红320亿，中信证券：质量与类红利为底仓跨年",
+   "source": "界面新闻",
+   "url": "https://stock.eastmoney.com/a/202612183958875144.html",
+   "pdf": "",
+   "published_at": "2026-12-18 10:55:14",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://stock.eastmoney.com/a/202612183958860331.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "固态电池国标启动！宁德时代等加快中试产线落地",
+   "source": "界面新闻",
+   "url": "https://stock.eastmoney.com/a/202612183958860331.html",
+   "pdf": "",
+   "published_at": "2026-12-18 10:31:47",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612183958859444.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "320亿元中期分红落地 贵州茅台分红融资比领跑A股",
+   "source": "中国证券报",
+   "url": "https://finance.eastmoney.com/a/202612183958859444.html",
+   "pdf": "",
+   "published_at": "2026-12-18 10:22:41",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612183958594866.html",
    "stock_code": "300750",
@@ -44,18 +104,6 @@
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612183958363281.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代拿下墨西哥首个GWh级储能大单；崔东树：全国乘用车行业11月末库存353万辆丨汽车早参",
-   "source": "每日经济新闻",
-   "url": "https://finance.eastmoney.com/a/202612183958363281.html",
-   "pdf": "",
-   "published_at": "2026-12-18 07:00:04",
-   "level": 0,
-   "tags": []
-  },
-  {
    "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612173958152541.html",
    "stock_code": "600519",
    "kind": "news",
@@ -64,18 +112,6 @@
    "url": "https://finance.eastmoney.com/a/202612173958152541.html",
    "pdf": "",
    "published_at": "2026-12-18 06:43:13",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612173958186062.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代注销超12万份股票期权",
-   "source": "券商中国",
-   "url": "https://finance.eastmoney.com/a/202612173958186062.html",
-   "pdf": "",
-   "published_at": "2026-12-18 01:36:00",
    "level": 0,
    "tags": []
   },
