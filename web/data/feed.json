@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 02:52:48",
+ "generated_at": "2026-12-19 06:46:33",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -88,18 +88,6 @@
    "url": "https://stock.eastmoney.com/a/202612183958919619.html",
    "pdf": "",
    "published_at": "2026-12-18 11:14:20",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612183958875144.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "连续5日抢筹！红利质量ETF招商(159209)飘红，头号权重贵州茅台分红320亿，中信证券：质量与类红利为底仓跨年",
-   "source": "界面新闻",
-   "url": "https://stock.eastmoney.com/a/202612183958875144.html",
-   "pdf": "",
-   "published_at": "2026-12-18 10:55:14",
    "level": 0,
    "tags": []
   },
