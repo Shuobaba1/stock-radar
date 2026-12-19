@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 22:08:19",
+ "generated_at": "2026-12-20 02:24:05",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -31,6 +31,18 @@
   }
  ],
  "items": [
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612193959788985.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台：2027年全面推进渠道转型",
+   "source": "证券时报网",
+   "url": "https://finance.eastmoney.com/a/202612193959788985.html",
+   "pdf": "",
+   "published_at": "2026-12-19 22:34:00",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612193959756888.html",
    "stock_code": "600519",
