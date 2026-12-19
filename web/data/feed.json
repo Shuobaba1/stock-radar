@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 15:52:08",
+ "generated_at": "2026-12-19 22:08:19",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -32,6 +32,42 @@
  ],
  "items": [
   {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612193959756888.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台酒六省区渠道商座谈会召开",
+   "source": "中国经营报",
+   "url": "https://finance.eastmoney.com/a/202612193959756888.html",
+   "pdf": "",
+   "published_at": "2026-12-19 16:46:07",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612193959756992.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "2026年贵州茅台酒市场工作会召开",
+   "source": "中国经营报",
+   "url": "https://finance.eastmoney.com/a/202612193959756992.html",
+   "pdf": "",
+   "published_at": "2026-12-19 16:41:58",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612193959752180.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台：把市场稳定作为2027年工作的重中之重 保持渠道低库存、动销顺畅的良性态势",
+   "source": "人民财讯",
+   "url": "https://finance.eastmoney.com/a/202612193959752180.html",
+   "pdf": "",
+   "published_at": "2026-12-19 15:55:00",
+   "level": 0,
+   "tags": []
+  },
+  {
    "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612193959743960.html",
    "stock_code": "300750",
    "kind": "news",
@@ -40,18 +76,6 @@
    "url": "https://finance.eastmoney.com/a/202612193959743960.html",
    "pdf": "",
    "published_at": "2026-12-19 15:17:33",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612193959744184.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代起诉美五角大楼 要求撤销涉军企业认定",
-   "source": "财闻",
-   "url": "https://finance.eastmoney.com/a/202612193959744184.html",
-   "pdf": "",
-   "published_at": "2026-12-19 15:05:33",
    "level": 0,
    "tags": []
   },
@@ -360,18 +384,6 @@
    "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225682424&orgId=GD165627",
    "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-20/1225682424.PDF",
    "published_at": "2026-11-20 19:18:09",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:ann:cninfo:1225680288",
-   "stock_code": "300750",
-   "kind": "ann",
-   "title": "H股公告（翌日披露报表）",
-   "source": "巨潮资讯",
-   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225680288&orgId=GD165627",
-   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-19/1225680288.PDF",
-   "published_at": "2026-11-19 20:36:28",
    "level": 0,
    "tags": []
   },
