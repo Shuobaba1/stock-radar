@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 06:46:33",
+ "generated_at": "2026-12-19 10:07:23",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -52,18 +52,6 @@
    "url": "https://finance.eastmoney.com/a/202612183959184953.html",
    "pdf": "",
    "published_at": "2026-12-18 19:06:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612183959076794.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "21个月亏损逾8亿、营收下滑 宁德时代参股峰飞航空拟拆除红筹",
-   "source": "澎湃新闻",
-   "url": "https://finance.eastmoney.com/a/202612183959076794.html",
-   "pdf": "",
-   "published_at": "2026-12-18 17:08:01",
    "level": 0,
    "tags": []
   },
