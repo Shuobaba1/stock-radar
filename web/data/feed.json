@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20 14:16:46",
+ "generated_at": "2026-12-20 20:28:15",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -31,6 +31,66 @@
   }
  ],
  "items": [
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612203959893289.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代锂电池专列首发 交付稳定性增强",
+   "source": "上海证券报·中国证券网",
+   "url": "https://finance.eastmoney.com/a/202612203959893289.html",
+   "pdf": "",
+   "published_at": "2026-12-20 20:20:05",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612203959876145.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "9000亿龙头宁德时代 资金净卖出第一",
+   "source": "数据宝",
+   "url": "https://finance.eastmoney.com/a/202612203959876145.html",
+   "pdf": "",
+   "published_at": "2026-12-20 18:52:09",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612203959865341.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代：全国首列锂电池通用箱专列开行",
+   "source": "每日经济新闻",
+   "url": "https://finance.eastmoney.com/a/202612203959865341.html",
+   "pdf": "",
+   "published_at": "2026-12-20 16:58:59",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612203959863373.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代首列锂电池通用箱专列开行",
+   "source": "财联社",
+   "url": "https://finance.eastmoney.com/a/202612203959863373.html",
+   "pdf": "",
+   "published_at": "2026-12-20 16:55:13",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612203959856926.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "蔚来李斌回应与宁德时代换电竞争、汽车供应链等话题",
+   "source": "证券时报网",
+   "url": "https://finance.eastmoney.com/a/202612203959856926.html",
+   "pdf": "",
+   "published_at": "2026-12-20 16:19:00",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612203959815778.html",
    "stock_code": "300750",
@@ -112,18 +172,6 @@
    "url": "https://finance.eastmoney.com/a/202612183959244081.html",
    "pdf": "",
    "published_at": "2026-12-18 20:05:48",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612183959184953.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "华境汽车与宁德时代、时代电服将在华境专属体验中心全面建设第三代巧克力换电站",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612183959184953.html",
-   "pdf": "",
-   "published_at": "2026-12-18 19:06:00",
    "level": 0,
    "tags": []
   },
@@ -396,18 +444,6 @@
    "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225684766&orgId=GD165627",
    "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-23/1225684766.PDF",
    "published_at": "2026-11-23 19:20:28",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:ann:cninfo:1225682424",
-   "stock_code": "300750",
-   "kind": "ann",
-   "title": "H股公告（翌日披露报表）",
-   "source": "巨潮资讯",
-   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225682424&orgId=GD165627",
-   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-20/1225682424.PDF",
-   "published_at": "2026-11-20 19:18:09",
    "level": 0,
    "tags": []
   },
