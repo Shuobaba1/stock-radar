@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 05:34:31",
+ "generated_at": "2026-12-21 09:15:53",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,25 +12,61 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1516.44,
-   "change_pct": 2.02
+   "price": 1517.34,
+   "change_pct": 0.06
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 341.0,
-   "change_pct": -0.29
+   "price": 330.0,
+   "change_pct": -3.23
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 205.3,
-   "change_pct": -0.69
+   "price": 205.72,
+   "change_pct": 0.2
   }
  ],
  "items": [
+  {
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612213959998812.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "阿里、字节和腾讯正推动缩减与三星和SK海力士的长期内存芯片合同",
+   "source": "财闻",
+   "url": "https://finance.eastmoney.com/a/202612213959998812.html",
+   "pdf": "",
+   "published_at": "2026-12-21 09:14:09",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612213959993418.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "阿里、字节和腾讯正推动缩减与三星和SK海力士的长期内存芯片合同",
+   "source": "财闻",
+   "url": "https://finance.eastmoney.com/a/202612213959993418.html",
+   "pdf": "",
+   "published_at": "2026-12-21 09:06:02",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612213959994170.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "港股早报 | Anthropic市值突破2万亿美元 腾讯控股明年3月披露全年业绩",
+   "source": "财联社",
+   "url": "https://finance.eastmoney.com/a/202612213959994170.html",
+   "pdf": "",
+   "published_at": "2026-12-21 08:57:00",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612203959893289.html",
    "stock_code": "300750",
