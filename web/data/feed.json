@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 15:18:01",
+ "generated_at": "2026-12-22 01:53:43",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -19,8 +19,8 @@
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 350.0,
-   "change_pct": 2.64
+   "price": 349.4,
+   "change_pct": 2.46
   },
   {
    "code": "300750",
@@ -32,6 +32,118 @@
  ],
  "items": [
   {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612213960469897.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "苏州市委书记范波、市长王维会见宁德时代董事长曾毓群一行",
+   "source": "人民财讯",
+   "url": "https://finance.eastmoney.com/a/202612213960469897.html",
+   "pdf": "",
+   "published_at": "2026-12-21 21:08:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612213960489119.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代：选举苏婧为2026年A股第二期员工持股计划管理委员会主任",
+   "source": "证券日报",
+   "url": "https://finance.eastmoney.com/a/202612213960489119.html",
+   "pdf": "",
+   "published_at": "2026-12-21 21:05:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612213960435067.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代：第二期员工持股计划完成非交易过户642万股",
+   "source": "财中社",
+   "url": "https://finance.eastmoney.com/a/202612213960435067.html",
+   "pdf": "",
+   "published_at": "2026-12-21 20:28:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612213960423324.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "隔膜抢手！五家企业年内布局8个项目，年产314亿平方米！宁德时代12.6亿提前锁定璞泰来产能",
+   "source": "时代周报",
+   "url": "https://finance.eastmoney.com/a/202612213960423324.html",
+   "pdf": "",
+   "published_at": "2026-12-21 20:19:34",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612213960398449.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "南向资金追踪｜净买入超13亿港元 加仓建行及MINIMAX抛售腾讯",
+   "source": "财联社",
+   "url": "https://finance.eastmoney.com/a/202612213960398449.html",
+   "pdf": "",
+   "published_at": "2026-12-21 19:53:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:ann:cninfo:1225737189",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "关于选举2026年A股第二期员工持股计划管理委员会委员的公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225737189&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225737189.PDF",
+   "published_at": "2026-12-21 19:04:10",
+   "level": 2,
+   "tags": [
+    "股权激励"
+   ]
+  },
+  {
+   "uid": "300750:ann:cninfo:1225737190",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "关于2026年A股第二期员工持股计划完成非交易过户的公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225737190&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225737190.PDF",
+   "published_at": "2026-12-21 19:04:07",
+   "level": 2,
+   "tags": [
+    "股权激励"
+   ]
+  },
+  {
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612213960305156.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "南向资金丨腾讯控股逆势遭净卖出13.77亿港元",
+   "source": "第一财经",
+   "url": "https://finance.eastmoney.com/a/202612213960305156.html",
+   "pdf": "",
+   "published_at": "2026-12-21 17:42:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612213960270822.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "食品饮料行业资金流出榜：贵州茅台、五粮液等净流出资金居前",
+   "source": "证券时报网",
+   "url": "https://finance.eastmoney.com/a/202612213960270822.html",
+   "pdf": "",
+   "published_at": "2026-12-21 16:53:00",
+   "level": 0,
+   "tags": []
+  },
+  {
    "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612213960182455.html",
    "stock_code": "600519",
    "kind": "news",
@@ -40,30 +152,6 @@
    "url": "https://stock.eastmoney.com/a/202612213960182455.html",
    "pdf": "",
    "published_at": "2026-12-21 15:10:19",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612213960089473.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代固态项目获批！电池ETF永赢（158019）盘中涨超2.27%，创业板电池ETF永赢（158081）盘中涨超2.17%",
-   "source": "东方财富证券",
-   "url": "https://finance.eastmoney.com/a/202612213960089473.html",
-   "pdf": "",
-   "published_at": "2026-12-21 11:22:07",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://stock.eastmoney.com/a/202612213960041136.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "恒生互联网ETF华夏（513330）权重股阿里腾讯美团集体上涨，机构称港股或迎“圣诞行情”",
-   "source": "21世纪经济报道",
-   "url": "https://stock.eastmoney.com/a/202612213960041136.html",
-   "pdf": "",
-   "published_at": "2026-12-21 10:04:50",
    "level": 0,
    "tags": []
   },
@@ -80,18 +168,6 @@
    "tags": [
     "增持"
    ]
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612193959788985.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台：2027年全面推进渠道转型",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612193959788985.html",
-   "pdf": "",
-   "published_at": "2026-12-19 22:34:00",
-   "level": 0,
-   "tags": []
   },
   {
    "uid": "00700:ann:em_hk:AN202612181832882763",
