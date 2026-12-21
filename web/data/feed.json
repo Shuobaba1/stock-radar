@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 09:15:53",
+ "generated_at": "2026-12-21 15:18:01",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,132 +12,74 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1517.34,
-   "change_pct": 0.06
+   "price": 1500.93,
+   "change_pct": -1.02
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 330.0,
-   "change_pct": -3.23
+   "price": 350.0,
+   "change_pct": 2.64
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 205.72,
-   "change_pct": 0.2
+   "price": 208.8,
+   "change_pct": 1.7
   }
  ],
  "items": [
   {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612213959998812.html",
+   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612213960182455.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "2026年贵州茅台酱香酒市场工作会召开",
+   "source": "贵州茅台",
+   "url": "https://stock.eastmoney.com/a/202612213960182455.html",
+   "pdf": "",
+   "published_at": "2026-12-21 15:10:19",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612213960089473.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代固态项目获批！电池ETF永赢（158019）盘中涨超2.27%，创业板电池ETF永赢（158081）盘中涨超2.17%",
+   "source": "东方财富证券",
+   "url": "https://finance.eastmoney.com/a/202612213960089473.html",
+   "pdf": "",
+   "published_at": "2026-12-21 11:22:07",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "00700:news:em_news:https://stock.eastmoney.com/a/202612213960041136.html",
    "stock_code": "00700",
    "kind": "news",
-   "title": "阿里、字节和腾讯正推动缩减与三星和SK海力士的长期内存芯片合同",
-   "source": "财闻",
-   "url": "https://finance.eastmoney.com/a/202612213959998812.html",
+   "title": "恒生互联网ETF华夏（513330）权重股阿里腾讯美团集体上涨，机构称港股或迎“圣诞行情”",
+   "source": "21世纪经济报道",
+   "url": "https://stock.eastmoney.com/a/202612213960041136.html",
    "pdf": "",
-   "published_at": "2026-12-21 09:14:09",
+   "published_at": "2026-12-21 10:04:50",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612213959993418.html",
-   "stock_code": "00700",
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612213960012478.html",
+   "stock_code": "600519",
    "kind": "news",
-   "title": "阿里、字节和腾讯正推动缩减与三星和SK海力士的长期内存芯片合同",
-   "source": "财闻",
-   "url": "https://finance.eastmoney.com/a/202612213959993418.html",
+   "title": "主动ETF最新持仓：贵州茅台稳居重仓榜首，中国广核获大幅增持",
+   "source": "21世纪经济报道",
+   "url": "https://finance.eastmoney.com/a/202612213960012478.html",
    "pdf": "",
-   "published_at": "2026-12-21 09:06:02",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612213959994170.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "港股早报 | Anthropic市值突破2万亿美元 腾讯控股明年3月披露全年业绩",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612213959994170.html",
-   "pdf": "",
-   "published_at": "2026-12-21 08:57:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612203959893289.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代锂电池专列首发 交付稳定性增强",
-   "source": "上海证券报·中国证券网",
-   "url": "https://finance.eastmoney.com/a/202612203959893289.html",
-   "pdf": "",
-   "published_at": "2026-12-20 20:20:05",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612203959876145.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "9000亿龙头宁德时代 资金净卖出第一",
-   "source": "数据宝",
-   "url": "https://finance.eastmoney.com/a/202612203959876145.html",
-   "pdf": "",
-   "published_at": "2026-12-20 18:52:09",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612203959865341.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代：全国首列锂电池通用箱专列开行",
-   "source": "每日经济新闻",
-   "url": "https://finance.eastmoney.com/a/202612203959865341.html",
-   "pdf": "",
-   "published_at": "2026-12-20 16:58:59",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612203959863373.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代首列锂电池通用箱专列开行",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612203959863373.html",
-   "pdf": "",
-   "published_at": "2026-12-20 16:55:13",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612203959856926.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "蔚来李斌回应与宁德时代换电竞争、汽车供应链等话题",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612203959856926.html",
-   "pdf": "",
-   "published_at": "2026-12-20 16:19:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612203959815778.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "蔚来回应与宁德时代的换电竞争：乐于看到换电越来越成为行业共识",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612203959815778.html",
-   "pdf": "",
-   "published_at": "2026-12-20 10:52:00",
-   "level": 0,
-   "tags": []
+   "published_at": "2026-12-21 09:30:00",
+   "level": 1,
+   "tags": [
+    "增持"
+   ]
   },
   {
    "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612193959788985.html",
@@ -148,66 +90,6 @@
    "url": "https://finance.eastmoney.com/a/202612193959788985.html",
    "pdf": "",
    "published_at": "2026-12-19 22:34:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612193959756888.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台酒六省区渠道商座谈会召开",
-   "source": "中国经营报",
-   "url": "https://finance.eastmoney.com/a/202612193959756888.html",
-   "pdf": "",
-   "published_at": "2026-12-19 16:46:07",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612193959756992.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "2026年贵州茅台酒市场工作会召开",
-   "source": "中国经营报",
-   "url": "https://finance.eastmoney.com/a/202612193959756992.html",
-   "pdf": "",
-   "published_at": "2026-12-19 16:41:58",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612193959752180.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台：把市场稳定作为2027年工作的重中之重 保持渠道低库存、动销顺畅的良性态势",
-   "source": "人民财讯",
-   "url": "https://finance.eastmoney.com/a/202612193959752180.html",
-   "pdf": "",
-   "published_at": "2026-12-19 15:55:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612193959743960.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代起诉美五角大楼 要求撤销涉军企业认定",
-   "source": "财闻",
-   "url": "https://finance.eastmoney.com/a/202612193959743960.html",
-   "pdf": "",
-   "published_at": "2026-12-19 15:17:33",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612183959244081.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "南向资金追踪｜本周净买入超114亿港元 加仓腾讯及建行流出百济神州",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612183959244081.html",
-   "pdf": "",
-   "published_at": "2026-12-18 20:05:48",
    "level": 0,
    "tags": []
   },
