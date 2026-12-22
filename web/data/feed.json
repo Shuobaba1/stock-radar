@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 23:51:44",
+ "generated_at": "2026-12-23 05:27:01",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -31,6 +31,30 @@
   }
  ],
  "items": [
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233961626220.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代加码 “换电时代”还有多远",
+   "source": "上海证券报",
+   "url": "https://finance.eastmoney.com/a/202612233961626220.html",
+   "pdf": "",
+   "published_at": "2026-12-23 02:00:55",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233961623091.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代与京东养车深化战略合作 涵盖电池基础检测与保养服务",
+   "source": "证券时报",
+   "url": "https://finance.eastmoney.com/a/202612233961623091.html",
+   "pdf": "",
+   "published_at": "2026-12-23 01:52:31",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612223961438964.html",
    "stock_code": "00700",
@@ -78,18 +102,6 @@
    "url": "https://stock.eastmoney.com/a/202612223961401512.html",
    "pdf": "",
    "published_at": "2026-12-22 15:02:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612223961202718.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台半日涨超1%，食品饮料ETF华夏（515170）盘中估算持仓贵州茅台19%",
-   "source": "21世纪经济报道",
-   "url": "https://stock.eastmoney.com/a/202612223961202718.html",
-   "pdf": "",
-   "published_at": "2026-12-22 12:10:42",
    "level": 0,
    "tags": []
   },
