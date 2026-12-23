@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 05:27:01",
+ "generated_at": "2026-12-23 10:17:34",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,25 +12,97 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1530.0,
-   "change_pct": 1.94
+   "price": 1523.53,
+   "change_pct": -0.42
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 344.6,
-   "change_pct": -1.37
+   "price": 353.8,
+   "change_pct": 2.67
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 207.76,
-   "change_pct": -0.5
+   "price": 210.64,
+   "change_pct": 1.39
   }
  ],
  "items": [
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962121445.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "蔚来与宁德时代将深度合作开发大圆柱电池",
+   "source": "北京商报",
+   "url": "https://finance.eastmoney.com/a/202612233962121445.html",
+   "pdf": "",
+   "published_at": "2026-12-23 09:45:01",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612233962124887.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "壹评级：贵州茅台推进代售机制改革，看好业绩稳健向上",
+   "source": "第一财经",
+   "url": "https://finance.eastmoney.com/a/202612233962124887.html",
+   "pdf": "",
+   "published_at": "2026-12-23 09:39:26",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612233962115349.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "中国建筑目标价涨幅超40%，贵州茅台、长鑫科技等股获推荐｜券商评级观察",
+   "source": "21世纪经济报道",
+   "url": "https://finance.eastmoney.com/a/202612233962115349.html",
+   "pdf": "",
+   "published_at": "2026-12-23 09:08:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233961956784.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "蔚来公司、宁德时代签约，深化战略合作",
+   "source": "大河财立方",
+   "url": "https://finance.eastmoney.com/a/202612233961956784.html",
+   "pdf": "",
+   "published_at": "2026-12-23 08:48:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233961899250.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "蔚来公司与宁德时代全面深化战略合作",
+   "source": "人民财讯",
+   "url": "https://finance.eastmoney.com/a/202612233961899250.html",
+   "pdf": "",
+   "published_at": "2026-12-23 08:34:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233961894795.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "上证深一度 | 宁德时代加码 “换电时代”还有多远",
+   "source": "上海证券报·中国证券网",
+   "url": "https://finance.eastmoney.com/a/202612233961894795.html",
+   "pdf": "",
+   "published_at": "2026-12-23 08:14:10",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233961626220.html",
    "stock_code": "300750",
@@ -39,19 +111,7 @@
    "source": "上海证券报",
    "url": "https://finance.eastmoney.com/a/202612233961626220.html",
    "pdf": "",
-   "published_at": "2026-12-23 02:00:55",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233961623091.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代与京东养车深化战略合作 涵盖电池基础检测与保养服务",
-   "source": "证券时报",
-   "url": "https://finance.eastmoney.com/a/202612233961623091.html",
-   "pdf": "",
-   "published_at": "2026-12-23 01:52:31",
+   "published_at": "2026-12-23 07:11:55",
    "level": 0,
    "tags": []
   },
@@ -68,54 +128,6 @@
    "tags": [
     "减持"
    ]
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612223961402720.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "京东养车与宁德时代深化战略合作 涵盖电池基础检测与保养服务",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612223961402720.html",
-   "pdf": "",
-   "published_at": "2026-12-22 19:23:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612223961364957.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "京东养车与宁德时代战略合作再深化 从门店试点走向体系化协同",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612223961364957.html",
-   "pdf": "",
-   "published_at": "2026-12-22 18:35:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612223961401512.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台涨1.83%力挺，红利质量ETF招商(159209)午后扩大升势！中信证券：以质量与类红利资产为底仓",
-   "source": "界面新闻",
-   "url": "https://stock.eastmoney.com/a/202612223961401512.html",
-   "pdf": "",
-   "published_at": "2026-12-22 15:02:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612213960398449.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "南向资金追踪｜净买入超13亿港元 加仓建行及MINIMAX抛售腾讯",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612213960398449.html",
-   "pdf": "",
-   "published_at": "2026-12-21 19:53:00",
-   "level": 0,
-   "tags": []
   },
   {
    "uid": "300750:ann:cninfo:1225737189",
