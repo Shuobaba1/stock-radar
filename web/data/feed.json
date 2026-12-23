@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 17:55:55",
+ "generated_at": "2026-12-24 01:14:49",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -32,6 +32,90 @@
  ],
  "items": [
   {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243962668849.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "产业链协同再升级 蔚来与宁德时代深化合作",
+   "source": "证券日报",
+   "url": "https://finance.eastmoney.com/a/202612243962668849.html",
+   "pdf": "",
+   "published_at": "2026-12-24 00:29:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962644757.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "蔚来牵手宁德时代，大圆柱电池进入量产倒计时",
+   "source": "国际金融报",
+   "url": "https://finance.eastmoney.com/a/202612233962644757.html",
+   "pdf": "",
+   "published_at": "2026-12-23 23:15:03",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962583884.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "蔚来与宁德时代又签战略合作，首次指向大圆柱电池",
+   "source": "界面新闻",
+   "url": "https://finance.eastmoney.com/a/202612233962583884.html",
+   "pdf": "",
+   "published_at": "2026-12-23 21:41:18",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962569769.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代 最新披露",
+   "source": "每日经济新闻",
+   "url": "https://finance.eastmoney.com/a/202612233962569769.html",
+   "pdf": "",
+   "published_at": "2026-12-23 21:34:55",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962502760.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代：完成注销121445份股票期权",
+   "source": "证券日报",
+   "url": "https://finance.eastmoney.com/a/202612233962502760.html",
+   "pdf": "",
+   "published_at": "2026-12-23 20:15:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962434795.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代注销约12.14万份股票期权，涉及1人离职、45人到期未行权",
+   "source": "每日经济新闻",
+   "url": "https://finance.eastmoney.com/a/202612233962434795.html",
+   "pdf": "",
+   "published_at": "2026-12-23 19:20:29",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "00700:news:em_news:https://stock.eastmoney.com/a/202612233962481737.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "“大空头”高调唱多？腾讯拉升6%，港股互联网ETF华宝(513770)标的指数上探4%，这次能支棱起来吗？",
+   "source": "界面新闻",
+   "url": "https://stock.eastmoney.com/a/202612233962481737.html",
+   "pdf": "",
+   "published_at": "2026-12-23 18:29:08",
+   "level": 0,
+   "tags": []
+  },
+  {
    "uid": "300750:ann:cninfo:1225740592",
    "stock_code": "300750",
    "kind": "ann",
@@ -46,26 +130,14 @@
    ]
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962378393.html",
-   "stock_code": "300750",
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612233962380834.html",
+   "stock_code": "00700",
    "kind": "news",
-   "title": "宁德时代大宗交易成交4.49万股 成交额746.28万元",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612233962378393.html",
+   "title": "港股冲高回落：腾讯阿里领涨难续强势，假期前有资金谨慎离场",
+   "source": "每日经济新闻",
+   "url": "https://finance.eastmoney.com/a/202612233962380834.html",
    "pdf": "",
-   "published_at": "2026-12-23 17:31:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962352031.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "贝莱德在宁德时代H股的持股比例于12月18日从5.95%升至6.09%",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612233962352031.html",
-   "pdf": "",
-   "published_at": "2026-12-23 17:07:10",
+   "published_at": "2026-12-23 17:34:07",
    "level": 0,
    "tags": []
   },
@@ -82,30 +154,6 @@
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://stock.eastmoney.com/a/202612233962322357.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "大宗交易：宁德时代成交746.28万元，折价20.75%（12-23）",
-   "source": "东方财富Choice数据",
-   "url": "https://stock.eastmoney.com/a/202612233962322357.html",
-   "pdf": "",
-   "published_at": "2026-12-23 16:32:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962302986.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "蔚来与宁德时代全面深化战略合作，聚焦大圆柱电池、换电及电池长寿命技术",
-   "source": "财闻",
-   "url": "https://finance.eastmoney.com/a/202612233962302986.html",
-   "pdf": "",
-   "published_at": "2026-12-23 15:58:30",
-   "level": 0,
-   "tags": []
-  },
-  {
    "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612233962271267.html",
    "stock_code": "600519",
    "kind": "news",
@@ -114,18 +162,6 @@
    "url": "https://stock.eastmoney.com/a/202612233962271267.html",
    "pdf": "",
    "published_at": "2026-12-23 15:13:54",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962255685.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "蔚来与宁德时代深化合作，大圆柱电池将成下一步重点合作方向",
-   "source": "新华财经",
-   "url": "https://finance.eastmoney.com/a/202612233962255685.html",
-   "pdf": "",
-   "published_at": "2026-12-23 14:45:15",
    "level": 0,
    "tags": []
   },
@@ -142,90 +178,6 @@
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962236244.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "蔚来与宁德时代全面深化战略合作 大圆柱电池为重点 李斌：预计2027年四季度陆续投产",
-   "source": "每日经济新闻",
-   "url": "https://finance.eastmoney.com/a/202612233962236244.html",
-   "pdf": "",
-   "published_at": "2026-12-23 14:06:17",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://stock.eastmoney.com/a/202612233962232447.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "港股通科技ETF鹏华(159751)标的指数涨近2%，腾讯首个金融Personal Agent将于12月底推出",
-   "source": "界面新闻",
-   "url": "https://stock.eastmoney.com/a/202612233962232447.html",
-   "pdf": "",
-   "published_at": "2026-12-23 13:59:36",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://stock.eastmoney.com/a/202612233962216757.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "港股互联网领涨！腾讯、阿里加码个人智能体，港股通互联网ETF永赢（159170）跟踪指数盘中涨超3%",
-   "source": "每日经济新闻",
-   "url": "https://stock.eastmoney.com/a/202612233962216757.html",
-   "pdf": "",
-   "published_at": "2026-12-23 13:35:41",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962211929.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代牵手蔚来！发力电池与换电",
-   "source": "上海证券报·中国证券网",
-   "url": "https://finance.eastmoney.com/a/202612233962211929.html",
-   "pdf": "",
-   "published_at": "2026-12-23 13:23:48",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612233962200586.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "腾讯WorkBuddy11月多端访问量1.94亿次，港股通互联网ETF鹏华涨超3%",
-   "source": "东方财富证券",
-   "url": "https://finance.eastmoney.com/a/202612233962200586.html",
-   "pdf": "",
-   "published_at": "2026-12-23 13:12:45",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612233962196039.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "腾讯、阿里加码个人智能体，美团推出“AI钱包”，港股通互联网ETF永赢盘中涨超3%！",
-   "source": "东方财富证券",
-   "url": "https://finance.eastmoney.com/a/202612233962196039.html",
-   "pdf": "",
-   "published_at": "2026-12-23 13:09:52",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962193196.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "蔚来与宁德时代深化战略合作 大圆柱电池成为合作重点",
-   "source": "中国证券报·中证金牛座",
-   "url": "https://finance.eastmoney.com/a/202612233962193196.html",
-   "pdf": "",
-   "published_at": "2026-12-23 13:06:52",
-   "level": 0,
-   "tags": []
-  },
-  {
    "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612233962157370.html",
    "stock_code": "600519",
    "kind": "news",
@@ -234,30 +186,6 @@
    "url": "https://finance.eastmoney.com/a/202612233962157370.html",
    "pdf": "",
    "published_at": "2026-12-23 10:38:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612233962124887.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "壹评级：贵州茅台推进代售机制改革，看好业绩稳健向上",
-   "source": "第一财经",
-   "url": "https://finance.eastmoney.com/a/202612233962124887.html",
-   "pdf": "",
-   "published_at": "2026-12-23 09:39:26",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612233962115349.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "中国建筑目标价涨幅超40%，贵州茅台、长鑫科技等股获推荐｜券商评级观察",
-   "source": "21世纪经济报道",
-   "url": "https://finance.eastmoney.com/a/202612233962115349.html",
-   "pdf": "",
-   "published_at": "2026-12-23 09:08:00",
    "level": 0,
    "tags": []
   },
@@ -548,18 +476,6 @@
    "tags": [
     "研报"
    ]
-  },
-  {
-   "uid": "300750:ann:cninfo:1225684766",
-   "stock_code": "300750",
-   "kind": "ann",
-   "title": "H股公告（翌日披露报表）",
-   "source": "巨潮资讯",
-   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225684766&orgId=GD165627",
-   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-23/1225684766.PDF",
-   "published_at": "2026-11-23 19:20:28",
-   "level": 0,
-   "tags": []
   },
   {
    "uid": "600519:report:em_report:AP202611191831864270",
