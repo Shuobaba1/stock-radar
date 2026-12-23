@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 01:14:49",
+ "generated_at": "2026-12-24 05:56:45",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -174,18 +174,6 @@
    "url": "https://finance.eastmoney.com/a/202612233962250372.html",
    "pdf": "",
    "published_at": "2026-12-23 14:40:05",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612233962157370.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台集团在天津成立租赁新公司",
-   "source": "人民财讯",
-   "url": "https://finance.eastmoney.com/a/202612233962157370.html",
-   "pdf": "",
-   "published_at": "2026-12-23 10:38:00",
    "level": 0,
    "tags": []
   },
