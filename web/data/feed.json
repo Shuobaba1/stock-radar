@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 10:36:32",
+ "generated_at": "2026-12-24 18:17:30",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,70 +12,118 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1530.53,
-   "change_pct": -0.35
+   "price": 1526.75,
+   "change_pct": -0.59
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 357.2,
-   "change_pct": -0.94
+   "price": 359.0,
+   "change_pct": -0.44
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 207.12,
-   "change_pct": -1.24
+   "price": 206.41,
+   "change_pct": -1.58
   }
  ],
  "items": [
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243962942083.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243963437661.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "能源早报 | 蔚来与宁德时代深化大圆柱电池等方面合作；紫金矿业巨龙矿区新增铜金属资源量超580万吨",
+   "title": "宁德时代：控股股东无偿捐赠部分公司股份过户手续已办理完毕",
    "source": "界面新闻",
-   "url": "https://finance.eastmoney.com/a/202612243962942083.html",
+   "url": "https://finance.eastmoney.com/a/202612243963437661.html",
    "pdf": "",
-   "published_at": "2026-12-24 08:14:56",
+   "published_at": "2026-12-24 17:46:10",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243962668849.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "产业链协同再升级 蔚来与宁德时代深化合作",
-   "source": "证券日报",
-   "url": "https://finance.eastmoney.com/a/202612243962668849.html",
-   "pdf": "",
-   "published_at": "2026-12-24 00:29:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962644757.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "蔚来牵手宁德时代，大圆柱电池进入量产倒计时",
-   "source": "国际金融报",
-   "url": "https://finance.eastmoney.com/a/202612233962644757.html",
-   "pdf": "",
-   "published_at": "2026-12-23 23:15:03",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://stock.eastmoney.com/a/202612233962481737.html",
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612243963439439.html",
    "stock_code": "00700",
    "kind": "news",
-   "title": "“大空头”高调唱多？腾讯拉升6%，港股互联网ETF华宝(513770)标的指数上探4%，这次能支棱起来吗？",
-   "source": "界面新闻",
-   "url": "https://stock.eastmoney.com/a/202612233962481737.html",
+   "title": "南向资金丨腾讯控股获净买入3.94亿港元",
+   "source": "第一财经",
+   "url": "https://finance.eastmoney.com/a/202612243963439439.html",
    "pdf": "",
-   "published_at": "2026-12-23 18:29:08",
+   "published_at": "2026-12-24 17:45:16",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243963440220.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代：控股股东向上海交大教育基金会捐赠150万股完成过户",
+   "source": "财联社",
+   "url": "https://finance.eastmoney.com/a/202612243963440220.html",
+   "pdf": "",
+   "published_at": "2026-12-24 17:44:56",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:ann:cninfo:1225743185",
+   "stock_code": "300750",
+   "kind": "ann",
+   "title": "关于控股股东无偿捐赠部分公司股份的进展公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225743185&orgId=GD165627",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-24/1225743185.PDF",
+   "published_at": "2026-12-24 17:42:08",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612243963416619.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "19只白酒股下跌 贵州茅台1526.75元/股收盘",
+   "source": "北京商报",
+   "url": "https://finance.eastmoney.com/a/202612243963416619.html",
+   "pdf": "",
+   "published_at": "2026-12-24 17:20:59",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243963402330.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代持续加码，苏度科技估值超35亿美元",
+   "source": "南方都市报",
+   "url": "https://finance.eastmoney.com/a/202612243963402330.html",
+   "pdf": "",
+   "published_at": "2026-12-24 16:47:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243963252715.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "广东东岛创业板IPO获受理：背靠第一大客户宁德时代，上半年净利润1亿元",
+   "source": "澎湃新闻",
+   "url": "https://finance.eastmoney.com/a/202612243963252715.html",
+   "pdf": "",
+   "published_at": "2026-12-24 13:31:33",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243963235673.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "金川瑞翔更新IPO财务数据：近九成收入来自宁德时代，磷酸铁锂业务刚刚起步",
+   "source": "深圳商报·读创",
+   "url": "https://finance.eastmoney.com/a/202612243963235673.html",
+   "pdf": "",
+   "published_at": "2026-12-24 12:56:22",
    "level": 0,
    "tags": []
   },
