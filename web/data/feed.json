@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 05:56:45",
+ "generated_at": "2026-12-24 10:36:32",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,25 +12,37 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1535.84,
-   "change_pct": 0.38
+   "price": 1530.53,
+   "change_pct": -0.35
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 360.6,
-   "change_pct": 4.64
+   "price": 357.2,
+   "change_pct": -0.94
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 209.72,
-   "change_pct": 0.94
+   "price": 207.12,
+   "change_pct": -1.24
   }
  ],
  "items": [
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243962942083.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "能源早报 | 蔚来与宁德时代深化大圆柱电池等方面合作；紫金矿业巨龙矿区新增铜金属资源量超580万吨",
+   "source": "界面新闻",
+   "url": "https://finance.eastmoney.com/a/202612243962942083.html",
+   "pdf": "",
+   "published_at": "2026-12-24 08:14:56",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243962668849.html",
    "stock_code": "300750",
@@ -52,54 +64,6 @@
    "url": "https://finance.eastmoney.com/a/202612233962644757.html",
    "pdf": "",
    "published_at": "2026-12-23 23:15:03",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962583884.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "蔚来与宁德时代又签战略合作，首次指向大圆柱电池",
-   "source": "界面新闻",
-   "url": "https://finance.eastmoney.com/a/202612233962583884.html",
-   "pdf": "",
-   "published_at": "2026-12-23 21:41:18",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962569769.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代 最新披露",
-   "source": "每日经济新闻",
-   "url": "https://finance.eastmoney.com/a/202612233962569769.html",
-   "pdf": "",
-   "published_at": "2026-12-23 21:34:55",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962502760.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代：完成注销121445份股票期权",
-   "source": "证券日报",
-   "url": "https://finance.eastmoney.com/a/202612233962502760.html",
-   "pdf": "",
-   "published_at": "2026-12-23 20:15:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612233962434795.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代注销约12.14万份股票期权，涉及1人离职、45人到期未行权",
-   "source": "每日经济新闻",
-   "url": "https://finance.eastmoney.com/a/202612233962434795.html",
-   "pdf": "",
-   "published_at": "2026-12-23 19:20:29",
    "level": 0,
    "tags": []
   },
@@ -128,54 +92,6 @@
    "tags": [
     "股权激励"
    ]
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612233962380834.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "港股冲高回落：腾讯阿里领涨难续强势，假期前有资金谨慎离场",
-   "source": "每日经济新闻",
-   "url": "https://finance.eastmoney.com/a/202612233962380834.html",
-   "pdf": "",
-   "published_at": "2026-12-23 17:34:07",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612233962374443.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "港股评级汇总：大和称腾讯开放Hy4.1 Flash公测反映快速迭代",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612233962374443.html",
-   "pdf": "",
-   "published_at": "2026-12-23 16:55:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612233962271267.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "前5大权重全部飘红！红利质量ETF招商(159209)权重贵州茅台、海康威视领衔",
-   "source": "界面新闻",
-   "url": "https://stock.eastmoney.com/a/202612233962271267.html",
-   "pdf": "",
-   "published_at": "2026-12-23 15:13:54",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612233962250372.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "华创证券：维持贵州茅台“强推”评级 目标价2030元",
-   "source": "财闻",
-   "url": "https://finance.eastmoney.com/a/202612233962250372.html",
-   "pdf": "",
-   "published_at": "2026-12-23 14:40:05",
-   "level": 0,
-   "tags": []
   },
   {
    "uid": "300750:ann:cninfo:1225737189",
