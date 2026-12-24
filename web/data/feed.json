@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 18:17:30",
+ "generated_at": "2026-12-25 01:42:32",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -31,6 +31,54 @@
   }
  ],
  "items": [
+  {
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612243963554157.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "中国儒意与腾讯科技签署AI影视技术服务协议，上限1.77亿元",
+   "source": "财中社",
+   "url": "https://finance.eastmoney.com/a/202612243963554157.html",
+   "pdf": "",
+   "published_at": "2026-12-24 20:24:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243963545437.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "近四成营收来自宁德时代，广东东岛闯关创业板",
+   "source": "北京商报",
+   "url": "https://finance.eastmoney.com/a/202612243963545437.html",
+   "pdf": "",
+   "published_at": "2026-12-24 20:08:26",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612243963524696.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "南向资金追踪｜净买入超6亿港元 加仓腾讯及汇丰控股抛售中芯国际",
+   "source": "财联社",
+   "url": "https://finance.eastmoney.com/a/202612243963524696.html",
+   "pdf": "",
+   "published_at": "2026-12-24 19:36:53",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243963462180.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "价值3亿元股份完成过户！宁德时代，最新公告",
+   "source": "每日经济新闻",
+   "url": "https://finance.eastmoney.com/a/202612243963462180.html",
+   "pdf": "",
+   "published_at": "2026-12-24 18:41:08",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243963437661.html",
    "stock_code": "300750",
@@ -88,42 +136,6 @@
    "url": "https://finance.eastmoney.com/a/202612243963416619.html",
    "pdf": "",
    "published_at": "2026-12-24 17:20:59",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243963402330.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代持续加码，苏度科技估值超35亿美元",
-   "source": "南方都市报",
-   "url": "https://finance.eastmoney.com/a/202612243963402330.html",
-   "pdf": "",
-   "published_at": "2026-12-24 16:47:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243963252715.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "广东东岛创业板IPO获受理：背靠第一大客户宁德时代，上半年净利润1亿元",
-   "source": "澎湃新闻",
-   "url": "https://finance.eastmoney.com/a/202612243963252715.html",
-   "pdf": "",
-   "published_at": "2026-12-24 13:31:33",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612243963235673.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "金川瑞翔更新IPO财务数据：近九成收入来自宁德时代，磷酸铁锂业务刚刚起步",
-   "source": "深圳商报·读创",
-   "url": "https://finance.eastmoney.com/a/202612243963235673.html",
-   "pdf": "",
-   "published_at": "2026-12-24 12:56:22",
    "level": 0,
    "tags": []
   },
