@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 18:27:26",
+ "generated_at": "2026-12-26 01:43:09",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -31,18 +31,6 @@
   }
  ],
  "items": [
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612253964295033.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代（苏州）储能技术有限公司成立",
-   "source": "证券日报",
-   "url": "https://finance.eastmoney.com/a/202612253964295033.html",
-   "pdf": "",
-   "published_at": "2026-12-25 13:52:00",
-   "level": 0,
-   "tags": []
-  },
   {
    "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612243963554157.html",
    "stock_code": "00700",
@@ -88,18 +76,6 @@
    "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225743185&orgId=GD165627",
    "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-24/1225743185.PDF",
    "published_at": "2026-12-24 17:42:08",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612243963416619.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "19只白酒股下跌 贵州茅台1526.75元/股收盘",
-   "source": "北京商报",
-   "url": "https://finance.eastmoney.com/a/202612243963416619.html",
-   "pdf": "",
-   "published_at": "2026-12-24 17:20:59",
    "level": 0,
    "tags": []
   },
@@ -376,18 +352,6 @@
    "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225691283&orgId=GD165627",
    "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-26/1225691283.PDF",
    "published_at": "2026-11-26 20:12:27",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:ann:cninfo:1225689004",
-   "stock_code": "300750",
-   "kind": "ann",
-   "title": "H股公告（翌日披露报表）",
-   "source": "巨潮资讯",
-   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225689004&orgId=GD165627",
-   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-25/1225689004.PDF",
-   "published_at": "2026-11-25 20:06:11",
    "level": 0,
    "tags": []
   },
