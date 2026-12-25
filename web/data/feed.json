@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 11:03:40",
+ "generated_at": "2026-12-25 18:27:26",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,7 +12,7 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1531.51,
+   "price": 1531.49,
    "change_pct": 0.31
   },
   {
@@ -26,44 +26,20 @@
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 206.62,
-   "change_pct": 0.1
+   "price": 206.4,
+   "change_pct": -0.0
   }
  ],
  "items": [
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612253964053252.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612253964295033.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "宁德时代成立乾行能源科技公司，注册资本50亿元",
-   "source": "人民财讯",
-   "url": "https://finance.eastmoney.com/a/202612253964053252.html",
+   "title": "宁德时代（苏州）储能技术有限公司成立",
+   "source": "证券日报",
+   "url": "https://finance.eastmoney.com/a/202612253964295033.html",
    "pdf": "",
-   "published_at": "2026-12-25 09:03:48",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612253964106996.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代成立乾行能源科技公司 注册资本50亿",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612253964106996.html",
-   "pdf": "",
-   "published_at": "2026-12-25 09:03:21",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612253963969791.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "115台极狐贝塔S3交付北京市公务出行 搭载宁德时代巧克力换电解决方案",
-   "source": "上海证券报·中国证券网",
-   "url": "https://finance.eastmoney.com/a/202612253963969791.html",
-   "pdf": "",
-   "published_at": "2026-12-25 08:44:00",
+   "published_at": "2026-12-25 13:52:00",
    "level": 0,
    "tags": []
   },
