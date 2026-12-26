@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 06:51:38",
+ "generated_at": "2026-12-26 10:58:14",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -31,6 +31,18 @@
   }
  ],
  "items": [
+  {
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612263964890824.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "不设上限！云端AI芯片龙头燧原科技：伴随算力需求扩张，2027年对腾讯系主体A关联交易额预计超21.65亿元",
+   "source": "每日经济新闻",
+   "url": "https://finance.eastmoney.com/a/202612263964890824.html",
+   "pdf": "",
+   "published_at": "2026-12-26 07:50:55",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612243963554157.html",
    "stock_code": "00700",
