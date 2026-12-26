@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 17:54:12",
+ "generated_at": "2026-12-27 00:22:02",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -31,6 +31,30 @@
   }
  ],
  "items": [
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612263965137058.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "佣金最高8%！贵州茅台2027年代售规则发布，激励投放实行“赛马式”竞争",
+   "source": "证券时报",
+   "url": "https://finance.eastmoney.com/a/202612263965137058.html",
+   "pdf": "",
+   "published_at": "2026-12-26 22:17:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612263965131717.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台：持续优化代售机制 激励投放实行“赛马式”竞争",
+   "source": "证券时报网",
+   "url": "https://finance.eastmoney.com/a/202612263965131717.html",
+   "pdf": "",
+   "published_at": "2026-12-26 21:02:52",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612263964890824.html",
    "stock_code": "00700",
@@ -352,18 +376,6 @@
    "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225693283&orgId=GD165627",
    "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225693283.PDF",
    "published_at": "2026-11-27 18:36:28",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:ann:cninfo:1225691283",
-   "stock_code": "300750",
-   "kind": "ann",
-   "title": "H股公告（翌日披露报表）",
-   "source": "巨潮资讯",
-   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225691283&orgId=GD165627",
-   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-26/1225691283.PDF",
-   "published_at": "2026-11-26 20:12:27",
    "level": 0,
    "tags": []
   },
