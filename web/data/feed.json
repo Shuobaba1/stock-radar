@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 03:44:13",
+ "generated_at": "2026-12-28 07:50:13",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -64,18 +64,6 @@
    "url": "https://finance.eastmoney.com/a/202612273965281714.html",
    "pdf": "",
    "published_at": "2026-12-27 22:04:33",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612273965205471.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "从“卖酒”到“卖生活方式”！2027贵州茅台酒全国渠道商会 释放哪些关键信号？",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612273965205471.html",
-   "pdf": "",
-   "published_at": "2026-12-27 15:21:00",
    "level": 0,
    "tags": []
   },
