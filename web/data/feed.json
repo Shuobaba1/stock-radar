@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 22:32:25",
+ "generated_at": "2026-12-28 03:44:13",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -31,6 +31,30 @@
   }
  ],
  "items": [
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612283965322668.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台健全厂商合作机制",
+   "source": "证券日报",
+   "url": "https://finance.eastmoney.com/a/202612283965322668.html",
+   "pdf": "",
+   "published_at": "2026-12-28 00:59:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612273965291950.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台：酱香酒明年投放量将与今年持平 对经销商实行分档准入制",
+   "source": "财联社",
+   "url": "https://finance.eastmoney.com/a/202612273965291950.html",
+   "pdf": "",
+   "published_at": "2026-12-27 22:45:08",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612273965281714.html",
    "stock_code": "00700",
@@ -350,34 +374,6 @@
    "published_at": "2026-12-02 19:56:08",
    "level": 0,
    "tags": []
-  },
-  {
-   "uid": "600519:ann:cninfo:1225692814",
-   "stock_code": "600519",
-   "kind": "ann",
-   "title": "贵州茅台第五届董事会2026年度第八次会议决议公告",
-   "source": "巨潮资讯",
-   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225692814&orgId=gssh0600519",
-   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692814.PDF",
-   "published_at": "2026-11-28 00:00:00",
-   "level": 1,
-   "tags": [
-    "会议决议"
-   ]
-  },
-  {
-   "uid": "600519:ann:cninfo:1225692801",
-   "stock_code": "600519",
-   "kind": "ann",
-   "title": "贵州茅台2026年中期利润分配方案公告",
-   "source": "巨潮资讯",
-   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225692801&orgId=gssh0600519",
-   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692801.PDF",
-   "published_at": "2026-11-28 00:00:00",
-   "level": 2,
-   "tags": [
-    "分红派息"
-   ]
   },
   {
    "uid": "300750:report:em_report:AP202611251832010598",
