@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 15:11:38",
+ "generated_at": "2026-12-27 22:32:25",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -32,6 +32,30 @@
  ],
  "items": [
   {
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612273965281714.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "云端AI芯片龙头燧原科技：未来对腾讯销售金额提升将持续",
+   "source": "每日经济新闻",
+   "url": "https://finance.eastmoney.com/a/202612273965281714.html",
+   "pdf": "",
+   "published_at": "2026-12-27 22:04:33",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612273965205471.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "从“卖酒”到“卖生活方式”！2027贵州茅台酒全国渠道商会 释放哪些关键信号？",
+   "source": "财联社",
+   "url": "https://finance.eastmoney.com/a/202612273965205471.html",
+   "pdf": "",
+   "published_at": "2026-12-27 15:21:00",
+   "level": 0,
+   "tags": []
+  },
+  {
    "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612273965180821.html",
    "stock_code": "300750",
    "kind": "news",
@@ -40,30 +64,6 @@
    "url": "https://finance.eastmoney.com/a/202612273965180821.html",
    "pdf": "",
    "published_at": "2026-12-27 11:41:28",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612263965137058.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "佣金最高8%！贵州茅台2027年代售规则发布，激励投放实行“赛马式”竞争",
-   "source": "证券时报",
-   "url": "https://finance.eastmoney.com/a/202612263965137058.html",
-   "pdf": "",
-   "published_at": "2026-12-26 22:17:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612263965131717.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台：持续优化代售机制 激励投放实行“赛马式”竞争",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612263965131717.html",
-   "pdf": "",
-   "published_at": "2026-12-26 21:02:52",
    "level": 0,
    "tags": []
   },
@@ -378,18 +378,6 @@
    "tags": [
     "分红派息"
    ]
-  },
-  {
-   "uid": "300750:ann:cninfo:1225693283",
-   "stock_code": "300750",
-   "kind": "ann",
-   "title": "关于全资子公司参与投资产业投资基金的公告",
-   "source": "巨潮资讯",
-   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225693283&orgId=GD165627",
-   "pdf": "http://static.cninfo.com.cn/finalpage/2026-11-27/1225693283.PDF",
-   "published_at": "2026-11-27 18:36:28",
-   "level": 0,
-   "tags": []
   },
   {
    "uid": "300750:report:em_report:AP202611251832010598",
