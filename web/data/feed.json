@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 08:44:04",
+ "generated_at": "2026-12-27 15:11:38",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -31,6 +31,18 @@
   }
  ],
  "items": [
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612273965180821.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "新动态！金川瑞翔IPO更新披露招股书，近九成营收来自宁德时代",
+   "source": "北京商报",
+   "url": "https://finance.eastmoney.com/a/202612273965180821.html",
+   "pdf": "",
+   "published_at": "2026-12-27 11:41:28",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612263965137058.html",
    "stock_code": "600519",
