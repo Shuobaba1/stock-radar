@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 14:23:49",
+ "generated_at": "2026-12-29 01:45:28",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,34 +12,130 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1530.08,
-   "change_pct": -0.09
+   "price": 1528.0,
+   "change_pct": -0.23
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 351.6,
-   "change_pct": -2.06
+   "price": 351.8,
+   "change_pct": -2.01
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 208.95,
-   "change_pct": 1.24
+   "price": 208.88,
+   "change_pct": 1.2
   }
  ],
  "items": [
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612283965525611.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612293966075416.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "宁德时代在宁德成立乾行能源科技公司 注册资本50亿",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612283965525611.html",
+   "title": "天赐材料锁定 宁德时代225万吨电解液长协",
+   "source": "上海证券报",
+   "url": "https://finance.eastmoney.com/a/202612293966075416.html",
    "pdf": "",
-   "published_at": "2026-12-28 13:42:45",
+   "published_at": "2026-12-29 01:28:43",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612283965987921.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "三年225万吨！电解液“一哥”重回宁德时代供应链",
+   "source": "澎湃新闻",
+   "url": "https://finance.eastmoney.com/a/202612283965987921.html",
+   "pdf": "",
+   "published_at": "2026-12-28 22:13:27",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612283965929167.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "002709，子公司拿下宁德时代大单",
+   "source": "上海证券报",
+   "url": "https://finance.eastmoney.com/a/202612283965929167.html",
+   "pdf": "",
+   "published_at": "2026-12-28 21:32:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612283965862293.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "Entech、宁德时代合作推进钠电储能在欧应用",
+   "source": "北京商报",
+   "url": "https://finance.eastmoney.com/a/202612283965862293.html",
+   "pdf": "",
+   "published_at": "2026-12-28 20:54:02",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612283965860493.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "天赐材料子公司与宁德时代签订采购协议，三年预计供应225万吨电解液",
+   "source": "时代周报",
+   "url": "https://finance.eastmoney.com/a/202612283965860493.html",
+   "pdf": "",
+   "published_at": "2026-12-28 20:49:20",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612283965848410.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "锁定中长期供货！天赐材料子公司与宁德时代签订三年采购协议：预计电解液供货225万吨，同步额外采购六氟磷酸锂按实际订单为准",
+   "source": "深圳商报·读创",
+   "url": "https://finance.eastmoney.com/a/202612283965848410.html",
+   "pdf": "",
+   "published_at": "2026-12-28 20:31:01",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612283965841454.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "2027年贵州茅台酱香酒全国渠道商会召开",
+   "source": "证券日报",
+   "url": "https://finance.eastmoney.com/a/202612283965841454.html",
+   "pdf": "",
+   "published_at": "2026-12-28 20:15:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612283965640652.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "14只白酒股下跌 贵州茅台1528.00元/股收盘",
+   "source": "北京商报",
+   "url": "https://finance.eastmoney.com/a/202612283965640652.html",
+   "pdf": "",
+   "published_at": "2026-12-28 16:46:46",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612283965648880.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "从“压货”到“赛马”，“股王”贵州茅台还能涨吗？",
+   "source": "金融投资网",
+   "url": "https://finance.eastmoney.com/a/202612283965648880.html",
+   "pdf": "",
+   "published_at": "2026-12-28 16:46:29",
    "level": 0,
    "tags": []
   },
@@ -52,30 +148,6 @@
    "url": "https://finance.eastmoney.com/a/202612273965281714.html",
    "pdf": "",
    "published_at": "2026-12-27 22:04:33",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612263964890824.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "不设上限！云端AI芯片龙头燧原科技：伴随算力需求扩张，2027年对腾讯系主体A关联交易额预计超21.65亿元",
-   "source": "每日经济新闻",
-   "url": "https://finance.eastmoney.com/a/202612263964890824.html",
-   "pdf": "",
-   "published_at": "2026-12-26 07:50:55",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612243963554157.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "中国儒意与腾讯科技签署AI影视技术服务协议，上限1.77亿元",
-   "source": "财中社",
-   "url": "https://finance.eastmoney.com/a/202612243963554157.html",
-   "pdf": "",
-   "published_at": "2026-12-24 20:24:00",
    "level": 0,
    "tags": []
   },
