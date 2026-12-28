@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 07:50:13",
+ "generated_at": "2026-12-28 14:23:49",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,46 +12,34 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1531.49,
-   "change_pct": 0.31
+   "price": 1530.08,
+   "change_pct": -0.09
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 359.0,
-   "change_pct": -0.44
+   "price": 351.6,
+   "change_pct": -2.06
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 206.4,
-   "change_pct": -0.0
+   "price": 208.95,
+   "change_pct": 1.24
   }
  ],
  "items": [
   {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612283965322668.html",
-   "stock_code": "600519",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612283965525611.html",
+   "stock_code": "300750",
    "kind": "news",
-   "title": "贵州茅台健全厂商合作机制",
-   "source": "证券日报",
-   "url": "https://finance.eastmoney.com/a/202612283965322668.html",
-   "pdf": "",
-   "published_at": "2026-12-28 00:59:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612273965291950.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台：酱香酒明年投放量将与今年持平 对经销商实行分档准入制",
+   "title": "宁德时代在宁德成立乾行能源科技公司 注册资本50亿",
    "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612273965291950.html",
+   "url": "https://finance.eastmoney.com/a/202612283965525611.html",
    "pdf": "",
-   "published_at": "2026-12-27 22:45:08",
+   "published_at": "2026-12-28 13:42:45",
    "level": 0,
    "tags": []
   },
@@ -64,18 +52,6 @@
    "url": "https://finance.eastmoney.com/a/202612273965281714.html",
    "pdf": "",
    "published_at": "2026-12-27 22:04:33",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612273965180821.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "新动态！金川瑞翔IPO更新披露招股书，近九成营收来自宁德时代",
-   "source": "北京商报",
-   "url": "https://finance.eastmoney.com/a/202612273965180821.html",
-   "pdf": "",
-   "published_at": "2026-12-27 11:41:28",
    "level": 0,
    "tags": []
   },
@@ -100,30 +76,6 @@
    "url": "https://finance.eastmoney.com/a/202612243963554157.html",
    "pdf": "",
    "published_at": "2026-12-24 20:24:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612243963524696.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "南向资金追踪｜净买入超6亿港元 加仓腾讯及汇丰控股抛售中芯国际",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612243963524696.html",
-   "pdf": "",
-   "published_at": "2026-12-24 19:36:53",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612243963439439.html",
-   "stock_code": "00700",
-   "kind": "news",
-   "title": "南向资金丨腾讯控股获净买入3.94亿港元",
-   "source": "第一财经",
-   "url": "https://finance.eastmoney.com/a/202612243963439439.html",
-   "pdf": "",
-   "published_at": "2026-12-24 17:45:16",
    "level": 0,
    "tags": []
   },
