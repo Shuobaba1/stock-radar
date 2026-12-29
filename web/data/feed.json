@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 17:30:44",
+ "generated_at": "2026-12-30 01:58:20",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -32,38 +32,88 @@
  ],
  "items": [
   {
-   "uid": "300750:news:em_news:https://stock.eastmoney.com/a/202612293966812087.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612293967080338.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "大宗交易：宁德时代成交3956.59万元（12-29）",
-   "source": "东方财富Choice数据",
-   "url": "https://stock.eastmoney.com/a/202612293966812087.html",
+   "title": "宁德时代现2笔大宗交易 合计成交19.14万股",
+   "source": "证券时报网",
+   "url": "https://finance.eastmoney.com/a/202612293967080338.html",
    "pdf": "",
-   "published_at": "2026-12-29 16:32:19",
+   "published_at": "2026-12-29 21:18:00",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612293966734271.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612293967187292.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "宁德时代三年拟采购225万吨电解液 上游材料长协密集落地",
-   "source": "第一财经",
-   "url": "https://finance.eastmoney.com/a/202612293966734271.html",
+   "title": "宁德时代宁家服务24城同步开业 累计完成180城直营站签约",
+   "source": "观点网",
+   "url": "https://finance.eastmoney.com/a/202612293967187292.html",
    "pdf": "",
-   "published_at": "2026-12-29 15:05:01",
+   "published_at": "2026-12-29 21:16:00",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612293966731614.html",
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612293967188395.html",
    "stock_code": "300750",
    "kind": "news",
-   "title": "宁德时代注册“宁选商城”商标",
-   "source": "中新经纬",
-   "url": "https://finance.eastmoney.com/a/202612293966731614.html",
+   "title": "宁德时代明年一季度排产预计降20% 超出春节前后季节性波动",
+   "source": "观点网",
+   "url": "https://finance.eastmoney.com/a/202612293967188395.html",
    "pdf": "",
-   "published_at": "2026-12-29 14:52:42",
+   "published_at": "2026-12-29 20:52:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612293966990825.html",
+   "stock_code": "00700",
+   "kind": "news",
+   "title": "南向资金追踪｜净卖出超24亿港元 减持药明生物和腾讯加仓多只内银股",
+   "source": "财联社",
+   "url": "https://finance.eastmoney.com/a/202612293966990825.html",
+   "pdf": "",
+   "published_at": "2026-12-29 20:08:00",
+   "level": 1,
+   "tags": [
+    "减持"
+   ]
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612293966958073.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "行业观察｜渠道之问：面向2027，贵州茅台如何“蹄疾步稳”？",
+   "source": "财经杂志",
+   "url": "https://finance.eastmoney.com/a/202612293966958073.html",
+   "pdf": "",
+   "published_at": "2026-12-29 18:55:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612293966898214.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "疯狂的“铜博士”：有铜矿拍卖溢价696倍成交 宁德时代把“抢铜”战场延伸到矿山",
+   "source": "时代财经",
+   "url": "https://finance.eastmoney.com/a/202612293966898214.html",
+   "pdf": "",
+   "published_at": "2026-12-29 18:27:22",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612293967163019.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "浙商证券维持贵州茅台“买入”评级 2027年改革红利加速释放",
+   "source": "观点网",
+   "url": "https://finance.eastmoney.com/a/202612293967163019.html",
+   "pdf": "",
+   "published_at": "2026-12-29 15:54:00",
    "level": 0,
    "tags": []
   },
@@ -76,18 +126,6 @@
    "url": "https://stock.eastmoney.com/a/202612293966724345.html",
    "pdf": "",
    "published_at": "2026-12-29 14:41:03",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612293966712619.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代成功注册宁选商城商标",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612293966712619.html",
-   "pdf": "",
-   "published_at": "2026-12-29 14:12:53",
    "level": 0,
    "tags": []
   },
@@ -112,18 +150,6 @@
    "url": "https://finance.eastmoney.com/a/202612293966623382.html",
    "pdf": "",
    "published_at": "2026-12-29 10:17:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612293966492938.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "中际旭创目标价涨幅超35%；贵州茅台、漳州发展等股获推荐｜券商评级观察",
-   "source": "21财经",
-   "url": "https://finance.eastmoney.com/a/202612293966492938.html",
-   "pdf": "",
-   "published_at": "2026-12-29 09:02:00",
    "level": 0,
    "tags": []
   },
