@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 23:05:31",
+ "generated_at": "2026-12-31 05:21:06",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -31,6 +31,18 @@
   }
  ],
  "items": [
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612313968501312.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代换电业务加速推进",
+   "source": "经济参考报",
+   "url": "https://finance.eastmoney.com/a/202612313968501312.html",
+   "pdf": "",
+   "published_at": "2026-12-31 03:08:50",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612303968329726.html",
    "stock_code": "300750",
@@ -76,6 +88,18 @@
    "url": "https://finance.eastmoney.com/a/202612303968191253.html",
    "pdf": "",
    "published_at": "2026-12-30 19:32:49",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612303968451934.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "宁德时代固态电池中试线项目环评获批 规划年产250MWh研发能力",
+   "source": "观点地产网",
+   "url": "https://finance.eastmoney.com/a/202612303968451934.html",
+   "pdf": "",
+   "published_at": "2026-12-30 19:30:00",
    "level": 0,
    "tags": []
   },
