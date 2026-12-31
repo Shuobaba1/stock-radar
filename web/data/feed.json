@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 18:49:41",
+ "generated_at": "2027-01-01 02:42:47",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -60,6 +60,42 @@
    ]
   },
   {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612313969542919.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "最新公告！300390子公司，宁德时代拟增资入股",
+   "source": "证券时报网",
+   "url": "https://finance.eastmoney.com/a/202612313969542919.html",
+   "pdf": "",
+   "published_at": "2026-12-31 22:35:00",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612313969589749.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "清研电子连续完成A轮及A+轮数亿元融资 宁德时代参投",
+   "source": "观点网",
+   "url": "https://finance.eastmoney.com/a/202612313969589749.html",
+   "pdf": "",
+   "published_at": "2026-12-31 22:16:13",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612313969429268.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台12月31日大宗交易成交517.44万元",
+   "source": "证券时报网",
+   "url": "https://finance.eastmoney.com/a/202612313969429268.html",
+   "pdf": "",
+   "published_at": "2026-12-31 21:26:00",
+   "level": 0,
+   "tags": []
+  },
+  {
    "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612313969248798.html",
    "stock_code": "600519",
    "kind": "news",
@@ -92,30 +128,6 @@
    "url": "https://finance.eastmoney.com/a/202612313969193693.html",
    "pdf": "",
    "published_at": "2026-12-31 16:04:20",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612313969178674.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "2027年首批消费品以旧换新资金正式下达，消费板块活跃，贵州茅台翻红，消费ETF汇添富(159928)指数冲击三连阳，ETF前一日吸金超1亿元",
-   "source": "界面新闻",
-   "url": "https://stock.eastmoney.com/a/202612313969178674.html",
-   "pdf": "",
-   "published_at": "2026-12-31 14:56:55",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612313969141620.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "收官日，创3个月新高！贵州茅台榜一坐镇，红利质量ETF招商（159209）上演深V反转！",
-   "source": "21世纪经济报道",
-   "url": "https://stock.eastmoney.com/a/202612313969141620.html",
-   "pdf": "",
-   "published_at": "2026-12-31 14:49:28",
    "level": 0,
    "tags": []
   },
