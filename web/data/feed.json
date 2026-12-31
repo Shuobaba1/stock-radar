@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 10:39:54",
+ "generated_at": "2026-12-31 18:49:41",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,82 +12,122 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1566.53,
-   "change_pct": -0.09
+   "price": 1568.0,
+   "change_pct": 0.0
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 348.6,
-   "change_pct": -1.19
+   "price": 350.6,
+   "change_pct": -0.62
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 211.74,
-   "change_pct": -1.9
+   "price": 214.77,
+   "change_pct": -0.5
   }
  ],
  "items": [
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612313968501312.html",
-   "stock_code": "300750",
+   "uid": "600519:ann:cninfo:1225762704",
+   "stock_code": "600519",
+   "kind": "ann",
+   "title": "贵州茅台第五届董事会2026年度第十一次会议决议公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225762704&orgId=gssh0600519",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2027-01-01/1225762704.PDF",
+   "published_at": "2027-01-01 00:00:00",
+   "level": 1,
+   "tags": [
+    "会议决议"
+   ]
+  },
+  {
+   "uid": "600519:ann:cninfo:1225762696",
+   "stock_code": "600519",
+   "kind": "ann",
+   "title": "贵州茅台2027年度日常关联交易公告",
+   "source": "巨潮资讯",
+   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225762696&orgId=gssh0600519",
+   "pdf": "http://static.cninfo.com.cn/finalpage/2027-01-01/1225762696.PDF",
+   "published_at": "2027-01-01 00:00:00",
+   "level": 1,
+   "tags": [
+    "其他关注"
+   ]
+  },
+  {
+   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612313969248798.html",
+   "stock_code": "600519",
    "kind": "news",
-   "title": "宁德时代换电业务加速推进",
-   "source": "经济参考报",
-   "url": "https://finance.eastmoney.com/a/202612313968501312.html",
+   "title": "大宗交易：贵州茅台成交517.44万元（12-31）",
+   "source": "东方财富Choice数据",
+   "url": "https://stock.eastmoney.com/a/202612313969248798.html",
    "pdf": "",
-   "published_at": "2026-12-31 03:08:50",
+   "published_at": "2026-12-31 17:21:56",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612303968329726.html",
-   "stock_code": "300750",
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612313969236447.html",
+   "stock_code": "600519",
    "kind": "news",
-   "title": "港股公告精选｜中国中铁近期中标逾700亿元项目 龙蟠科技与宁德时代订立采购框架协议",
+   "title": "贵州茅台董事会通过2027年度不超39.39亿元日常关联交易",
+   "source": "观点网",
+   "url": "https://finance.eastmoney.com/a/202612313969236447.html",
+   "pdf": "",
+   "published_at": "2026-12-31 16:11:59",
+   "level": 0,
+   "tags": []
+  },
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612313969193693.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台：2027年度与控股股东等关联方预计开展不超39.39亿元日常关联交易",
    "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612303968329726.html",
+   "url": "https://finance.eastmoney.com/a/202612313969193693.html",
    "pdf": "",
-   "published_at": "2026-12-30 21:34:00",
+   "published_at": "2026-12-31 16:04:20",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612303968277338.html",
-   "stock_code": "300750",
+   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612313969178674.html",
+   "stock_code": "600519",
    "kind": "news",
-   "title": "断档一年后，天赐材料重新锁定宁德时代长协",
+   "title": "2027年首批消费品以旧换新资金正式下达，消费板块活跃，贵州茅台翻红，消费ETF汇添富(159928)指数冲击三连阳，ETF前一日吸金超1亿元",
    "source": "界面新闻",
-   "url": "https://finance.eastmoney.com/a/202612303968277338.html",
+   "url": "https://stock.eastmoney.com/a/202612313969178674.html",
    "pdf": "",
-   "published_at": "2026-12-30 21:01:36",
+   "published_at": "2026-12-31 14:56:55",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612303968265053.html",
-   "stock_code": "300750",
+   "uid": "600519:news:em_news:https://stock.eastmoney.com/a/202612313969141620.html",
+   "stock_code": "600519",
    "kind": "news",
-   "title": "龙蟠科技：董事会审议通过《关于预计与宁德时代新能源科技股份有限公司持续关连交易上限的议案》",
-   "source": "证券日报",
-   "url": "https://finance.eastmoney.com/a/202612303968265053.html",
+   "title": "收官日，创3个月新高！贵州茅台榜一坐镇，红利质量ETF招商（159209）上演深V反转！",
+   "source": "21世纪经济报道",
+   "url": "https://stock.eastmoney.com/a/202612313969141620.html",
    "pdf": "",
-   "published_at": "2026-12-30 20:48:00",
+   "published_at": "2026-12-31 14:49:28",
    "level": 0,
    "tags": []
   },
   {
-   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612303967965332.html",
+   "uid": "00700:news:em_news:https://finance.eastmoney.com/a/202612313969069549.html",
    "stock_code": "00700",
    "kind": "news",
-   "title": "元宝之后，腾讯推出“小元”，个人AI助手赛道再变拥挤",
-   "source": "21世纪经济报道",
-   "url": "https://finance.eastmoney.com/a/202612303967965332.html",
+   "title": "港股提前收盘：收官日，恒指、恒科齐涨；有色金属暴涨，消费、软件服务、房地产走低；大模型双雄持续调整，腾讯、阿里飘绿",
+   "source": "中新经纬",
+   "url": "https://finance.eastmoney.com/a/202612313969069549.html",
    "pdf": "",
-   "published_at": "2026-12-30 15:33:40",
+   "published_at": "2026-12-31 12:45:22",
    "level": 0,
    "tags": []
   },
