@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 05:21:06",
+ "generated_at": "2026-12-31 10:39:54",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -12,22 +12,22 @@
    "code": "600519",
    "name": "贵州茅台",
    "market": "A",
-   "price": 1568.0,
-   "change_pct": 2.35
+   "price": 1566.53,
+   "change_pct": -0.09
   },
   {
    "code": "00700",
    "name": "腾讯控股",
    "market": "HK",
-   "price": 352.8,
-   "change_pct": 1.32
+   "price": 348.6,
+   "change_pct": -1.19
   },
   {
    "code": "300750",
    "name": "宁德时代",
    "market": "A",
-   "price": 215.85,
-   "change_pct": 4.42
+   "price": 211.74,
+   "change_pct": -1.9
   }
  ],
  "items": [
@@ -76,78 +76,6 @@
    "url": "https://finance.eastmoney.com/a/202612303968265053.html",
    "pdf": "",
    "published_at": "2026-12-30 20:48:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612303968191253.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "龙蟠科技：与宁德时代订立采购框架协议",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612303968191253.html",
-   "pdf": "",
-   "published_at": "2026-12-30 19:32:49",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612303968451934.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "宁德时代固态电池中试线项目环评获批 规划年产250MWh研发能力",
-   "source": "观点地产网",
-   "url": "https://finance.eastmoney.com/a/202612303968451934.html",
-   "pdf": "",
-   "published_at": "2026-12-30 19:30:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612303968115835.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "2026年A股千元股盘点：5只科技股掉队，仅剩下贵州茅台一根独苗",
-   "source": "时代周报",
-   "url": "https://finance.eastmoney.com/a/202612303968115835.html",
-   "pdf": "",
-   "published_at": "2026-12-30 18:25:20",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612303968064258.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "13只白酒股上涨 贵州茅台上涨2.35%",
-   "source": "北京商报",
-   "url": "https://finance.eastmoney.com/a/202612303968064258.html",
-   "pdf": "",
-   "published_at": "2026-12-30 17:27:57",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612303968057345.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "蓝筹发力！主力资金，大幅流入宁德时代、启明星辰、天融信、贵州茅台、比亚迪",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612303968057345.html",
-   "pdf": "",
-   "published_at": "2026-12-30 17:04:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://fund.eastmoney.com/a/202612303968030840.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "2026年股王21次易主！谁在挑战贵州茅台？",
-   "source": "天天基金",
-   "url": "https://fund.eastmoney.com/a/202612303968030840.html",
-   "pdf": "",
-   "published_at": "2026-12-30 16:50:51",
    "level": 0,
    "tags": []
   },
