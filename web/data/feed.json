@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 02:42:47",
+ "generated_at": "2027-01-01 08:31:45",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -31,6 +31,18 @@
   }
  ],
  "items": [
+  {
+   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202701013969620486.html",
+   "stock_code": "600519",
+   "kind": "news",
+   "title": "贵州茅台 推动高质量发展 酿造高品质生活",
+   "source": "人民日报",
+   "url": "https://finance.eastmoney.com/a/202701013969620486.html",
+   "pdf": "",
+   "published_at": "2027-01-01 05:59:38",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "600519:ann:cninfo:1225762704",
    "stock_code": "600519",
@@ -104,30 +116,6 @@
    "url": "https://stock.eastmoney.com/a/202612313969248798.html",
    "pdf": "",
    "published_at": "2026-12-31 17:21:56",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612313969236447.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台董事会通过2027年度不超39.39亿元日常关联交易",
-   "source": "观点网",
-   "url": "https://finance.eastmoney.com/a/202612313969236447.html",
-   "pdf": "",
-   "published_at": "2026-12-31 16:11:59",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612313969193693.html",
-   "stock_code": "600519",
-   "kind": "news",
-   "title": "贵州茅台：2027年度与控股股东等关联方预计开展不超39.39亿元日常关联交易",
-   "source": "财联社",
-   "url": "https://finance.eastmoney.com/a/202612313969193693.html",
-   "pdf": "",
-   "published_at": "2026-12-31 16:04:20",
    "level": 0,
    "tags": []
   },
