@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 16:15:14",
+ "generated_at": "2027-01-02 00:43:47",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -31,6 +31,18 @@
   }
  ],
  "items": [
+  {
+   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202701013969881314.html",
+   "stock_code": "300750",
+   "kind": "news",
+   "title": "从被传“出局”到“牵手”宁德时代，天赐材料以价换量被评“报价激进”",
+   "source": "华夏时报",
+   "url": "https://finance.eastmoney.com/a/202701013969881314.html",
+   "pdf": "",
+   "published_at": "2027-01-01 19:30:45",
+   "level": 0,
+   "tags": []
+  },
   {
    "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202701013969830971.html",
    "stock_code": "600519",
@@ -94,30 +106,6 @@
    "tags": [
     "其他关注"
    ]
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612313969542919.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "最新公告！300390子公司，宁德时代拟增资入股",
-   "source": "证券时报网",
-   "url": "https://finance.eastmoney.com/a/202612313969542919.html",
-   "pdf": "",
-   "published_at": "2026-12-31 22:35:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202612313969589749.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "清研电子连续完成A轮及A+轮数亿元融资 宁德时代参投",
-   "source": "观点网",
-   "url": "https://finance.eastmoney.com/a/202612313969589749.html",
-   "pdf": "",
-   "published_at": "2026-12-31 22:16:13",
-   "level": 0,
-   "tags": []
   },
   {
    "uid": "600519:news:em_news:https://finance.eastmoney.com/a/202612313969429268.html",
@@ -340,56 +328,6 @@
    "url": "https://data.eastmoney.com/notices/detail/00700/AN202612041832388488.html",
    "pdf": "https://pdf.dfcfw.com/pdf/H2_AN202612041832388488_1.pdf",
    "published_at": "2026-12-04 00:00:00",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:ann:cninfo:1225704517",
-   "stock_code": "300750",
-   "kind": "ann",
-   "title": "H股公告（截至2026年11月30日止股份发行人的证券变动月报表）",
-   "source": "巨潮资讯",
-   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225704517&orgId=GD165627",
-   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704517.PDF",
-   "published_at": "2026-12-02 19:56:10",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:ann:cninfo:1225704396",
-   "stock_code": "300750",
-   "kind": "ann",
-   "title": "关于回购公司A股股份的进展公告",
-   "source": "巨潮资讯",
-   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225704396&orgId=GD165627",
-   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704396.PDF",
-   "published_at": "2026-12-02 19:56:10",
-   "level": 2,
-   "tags": [
-    "回购"
-   ]
-  },
-  {
-   "uid": "300750:ann:cninfo:1225704377",
-   "stock_code": "300750",
-   "kind": "ann",
-   "title": "关于参与投资的基金完成私募投资基金备案的公告",
-   "source": "巨潮资讯",
-   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225704377&orgId=GD165627",
-   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704377.PDF",
-   "published_at": "2026-12-02 19:56:10",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:ann:cninfo:1225704518",
-   "stock_code": "300750",
-   "kind": "ann",
-   "title": "H股公告（翌日披露报表）",
-   "source": "巨潮资讯",
-   "url": "http://www.cninfo.com.cn/new/disclosure/detail?announcementId=1225704518&orgId=GD165627",
-   "pdf": "http://static.cninfo.com.cn/finalpage/2026-12-02/1225704518.PDF",
-   "published_at": "2026-12-02 19:56:08",
    "level": 0,
    "tags": []
   },
