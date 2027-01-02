@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 11:28:04",
+ "generated_at": "2027-01-02 19:27:26",
  "timezone": "Asia/Shanghai",
  "window": {
   "announcement_days": 30,
@@ -52,18 +52,6 @@
    "url": "https://finance.eastmoney.com/a/202701013969830971.html",
    "pdf": "",
    "published_at": "2027-01-01 13:09:22",
-   "level": 0,
-   "tags": []
-  },
-  {
-   "uid": "300750:news:em_news:https://finance.eastmoney.com/a/202701013969809587.html",
-   "stock_code": "300750",
-   "kind": "news",
-   "title": "能源早报 | 亿纬锂能预计2026年归母净利润最高64.5亿元；宁德时代以6.94亿元认购天华时代6.5亿元注册资本",
-   "source": "界面新闻",
-   "url": "https://finance.eastmoney.com/a/202701013969809587.html",
-   "pdf": "",
-   "published_at": "2027-01-01 08:25:50",
    "level": 0,
    "tags": []
   },
